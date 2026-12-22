@@ -1,0 +1,4 @@
+window	n	events	OR_per10	ci_low	ci_high	p	status
+basal	112	26	1.3194285143415292	0.9923139239526769	1.754375870816177	0.056535323392209846	ok; standardized predictors for numerical stability
+first3_retained_AA	112	2					too few events for adjusted logistic inference; original fit separated; OR not reported
+AA	112	13	1.7777723114213329	1.2876797125985326	2.4543948004574236	0.00047141112460495534	ok; standardized predictors for numerical stability

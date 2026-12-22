@@ -1,0 +1,10 @@
+{
+  "candidates": 40,
+  "complete": 14,
+  "pass": 3,
+  "fail": 11,
+  "unknown": 26,
+  "optimistic_maximum": 29,
+  "required": 30,
+  "association_fitted": false
+}

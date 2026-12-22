@@ -1,0 +1,6 @@
+variable	compared	matching	different	unavailable
+age	112	112	0	0
+bmi	112	92	20	0
+hba1c	112	112	0	0
+reported_gender	112	111	1	0
+genetic_sex	83	83	0	29

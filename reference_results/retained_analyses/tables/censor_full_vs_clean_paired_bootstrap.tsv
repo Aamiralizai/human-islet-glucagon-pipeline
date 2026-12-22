@@ -1,0 +1,2 @@
+n_full	n_clean	full_beta	clean_beta	difference_clean_minus_full	bootstrap_valid	ci_low	ci_high	interpretation
+112	83	-0.05727674788949026	-0.04206846726107436	0.0152082806284159	2000	-0.024531261612283004	0.06787356071733566	conditional sample comparison; excluding flagged donors can select on outcome and reduce precision

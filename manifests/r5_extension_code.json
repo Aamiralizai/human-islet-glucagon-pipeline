@@ -1,0 +1,279 @@
+{
+  "files": [
+    {
+      "path": "extensions/Public_data_extension_2026-12-15/run_extension.py",
+      "analysis_source": "Public_data_extension_2026-12-15/run_extension.py",
+      "sha256": "956f7925d180a7c7c5e8c0537b5db4df2ecc4228986300765dde89c2435dd29d"
+    },
+    {
+      "path": "extensions/Public_data_extension_2026-12-15/code/prepare_clinical_features.py",
+      "analysis_source": "Public_data_extension_2026-12-15/code/prepare_clinical_features.py",
+      "sha256": "8a99665d87680a3ae1aaba1636a514e8f7d3e54aa3b099816ffb4f58975f119d"
+    },
+    {
+      "path": "extensions/Public_data_extension_2026-12-15/code/prepare_programme_and_gate.py",
+      "analysis_source": "Public_data_extension_2026-12-15/code/prepare_programme_and_gate.py",
+      "sha256": "3caeef9fa93842e9f054348aaaa28c7b59e512d3ba7a34f5ff40e2e8f90b5ea4"
+    },
+    {
+      "path": "extensions/Public_data_extension_2026-12-15/code/analyse_programme.py",
+      "analysis_source": "Public_data_extension_2026-12-15/code/analyse_programme.py",
+      "sha256": "8dce47493cce6c7c19db85142113b001fa33fb2143a659f950aefcceb95abb67"
+    },
+    {
+      "path": "extensions/Public_data_extension_2026-12-15/code/posthoc_QA_sensitivities.py",
+      "analysis_source": "Public_data_extension_2026-12-15/code/posthoc_QA_sensitivities.py",
+      "sha256": "26997320e661931e4fc159b0e2a0e72e931ed68d8719d54939908e92dfc8436a"
+    },
+    {
+      "path": "extensions/Public_data_extension_2026-12-15/external_signature/derive_external_de.R",
+      "analysis_source": "Public_data_extension_2026-12-15/external_signature/derive_external_de.R",
+      "sha256": "3fe454a6c6ddc345665f732df8a2039c5629d709705bc4cecfa5e873f214eb18"
+    },
+    {
+      "path": "extensions/Public_data_extension_2026-12-15/external_signature/map_and_freeze_signature.py",
+      "analysis_source": "Public_data_extension_2026-12-15/external_signature/map_and_freeze_signature.py",
+      "sha256": "d1f9da74f60f24b3e039d42d846a6f304f857cff6c295ab9550f0a7ddbca3452"
+    },
+    {
+      "path": "extensions/Public_data_extension_2026-12-15/hpap_preflight/extract_alpha_allgenes.R",
+      "analysis_source": "Public_data_extension_2026-12-15/hpap_preflight/extract_alpha_allgenes.R",
+      "sha256": "14c93bbe2ee2ce782830af949fe49be08fe3a5bdc51189880b435799f5b1842e"
+    },
+    {
+      "path": "extensions/Public_data_extension_2026-12-15/hpap_preflight/run_cell_reliability.R",
+      "analysis_source": "Public_data_extension_2026-12-15/hpap_preflight/run_cell_reliability.R",
+      "sha256": "2251297b3d647c6c8420fe18e808f28f0c9134a66fdb02602fc23a72951584c3"
+    },
+    {
+      "path": "extensions/Public_data_extension_2026-12-15/hpap_preflight/build_pilot_figure.py",
+      "analysis_source": "Public_data_extension_2026-12-15/hpap_preflight/build_pilot_figure.py",
+      "sha256": "e00fe12a9666391a9cc2a1093effd8c4eb4ae368c081d8bef101e02bb8e08769"
+    },
+    {
+      "path": "extensions/Public_data_extension_2026-12-15/orthogonal_analysis/code/extract_and_gate_patchseq.py",
+      "analysis_source": "Public_data_extension_2026-12-15/orthogonal_analysis/code/extract_and_gate_patchseq.py",
+      "sha256": "216a3e0b0d4c2860b3f2089968234990440198dc7a02c50bd736b500e97674a9"
+    },
+    {
+      "path": "extensions/Public_data_extension_2026-12-15/orthogonal_analysis/code/verify_patchseq_stop.py",
+      "analysis_source": "Public_data_extension_2026-12-15/orthogonal_analysis/code/verify_patchseq_stop.py",
+      "sha256": "87b6113ceb98815507fdc1b3f804fe82fb02feeaff7bfb5a4103ffe34215a09f"
+    },
+    {
+      "path": "extensions/Public_physiology_analyses_2026-12-15/run_pipeline.py",
+      "analysis_source": "Public_physiology_analyses_2026-12-15/run_pipeline.py",
+      "sha256": "e7090dfd2c1b7c6d1c5cb11b05f8aa820ecf96fa4370b2c5b38df943f1d4bf55"
+    },
+    {
+      "path": "extensions/Public_physiology_analyses_2026-12-15/requirements.txt",
+      "analysis_source": "Public_physiology_analyses_2026-12-15/requirements.txt",
+      "sha256": "eb396caa8799d2c051b20eb79e1fc3cc44ea7434173f65c89ec5715bf62df011"
+    },
+    {
+      "path": "extensions/Public_physiology_analyses_2026-12-15/code/analysis1_reserve.py",
+      "analysis_source": "Public_physiology_analyses_2026-12-15/code/analysis1_reserve.py",
+      "sha256": "f99619c621e11aadef51d41a59e5c423709b1b78008b6d3156bfcc00f81807a2"
+    },
+    {
+      "path": "extensions/Public_physiology_analyses_2026-12-15/code/analysis2_coupling.py",
+      "analysis_source": "Public_physiology_analyses_2026-12-15/code/analysis2_coupling.py",
+      "sha256": "c752eeae32ab07d1223b9e919c03a034de29647aafc4fc26da27ff9e913a026f"
+    },
+    {
+      "path": "extensions/Public_physiology_analyses_2026-12-15/code/analysis2_coverage_audit.py",
+      "analysis_source": "Public_physiology_analyses_2026-12-15/code/analysis2_coverage_audit.py",
+      "sha256": "25e3da44ad090921c466c5b5efebd33615e4d211cf5493c474cd5c5673f8f183"
+    },
+    {
+      "path": "extensions/Public_physiology_analyses_2026-12-15/code/common.py",
+      "analysis_source": "Public_physiology_analyses_2026-12-15/code/common.py",
+      "sha256": "df8421b74dd35146ae2580be66b6423852dd56aeff3ca9e17628528263ecd45e"
+    },
+    {
+      "path": "extensions/Public_physiology_analyses_2026-12-15/code/summarize_results.py",
+      "analysis_source": "Public_physiology_analyses_2026-12-15/code/summarize_results.py",
+      "sha256": "6e2236e0f827ed3b6fd0e33f106a7ea8cb87995249b9a589b97d49dbddaf2f70"
+    },
+    {
+      "path": "extensions/Public_physiology_analyses_2026-12-15/code/build_figures.py",
+      "analysis_source": "Public_physiology_analyses_2026-12-15/code/build_figures.py",
+      "sha256": "fd38e851a2405e58d116e7ed33f42f15506d232242e28b0be1d2d07078b851ad"
+    },
+    {
+      "path": "extensions/Public_physiology_analyses_2026-12-15/code/build_report.py",
+      "analysis_source": "Public_physiology_analyses_2026-12-15/code/build_report.py",
+      "sha256": "22ed4b6969ec2aca6e86ac936dd178ed375817b910e3f38bf64f5c0217823c4d"
+    },
+    {
+      "path": "extensions/Public_physiology_analyses_2026-12-15/code/cache_sources.py",
+      "analysis_source": "Public_physiology_analyses_2026-12-15/code/cache_sources.py",
+      "sha256": "6a36a4d62e827c1caa7b9faf0661bf57d76ba1c718f0725eff39f4ce245d68cc"
+    },
+    {
+      "path": "extensions/SLC7A2_calibration_2026-12-16/code/run_pipeline.py",
+      "analysis_source": "SLC7A2_calibration_2026-12-16/code/run_pipeline.py",
+      "sha256": "a48150e44bfbb0a7279e036c798fedbf52ed25972fc79cd9d807f2687bd51a3b"
+    },
+    {
+      "path": "extensions/SLC7A2_calibration_2026-12-16/code/requirements.txt",
+      "analysis_source": "SLC7A2_calibration_2026-12-16/code/requirements.txt",
+      "sha256": "9503c4faa7c8c832391fa456f355cf469abdb198291bbbc517d9095784128e11"
+    },
+    {
+      "path": "extensions/SLC7A2_calibration_2026-12-16/code/calibration_release.py",
+      "analysis_source": "SLC7A2_calibration_2026-12-16/code/calibration_release.py",
+      "sha256": "152aedb71ab335c9cc9c71bcb8d95ed68ec220d5ab013ed83c2c8eea72a677ee"
+    },
+    {
+      "path": "extensions/SLC7A2_calibration_2026-12-16/code/calibration_engine.py",
+      "analysis_source": "SLC7A2_calibration_2026-12-16/code/calibration_engine.py",
+      "sha256": "3344dba09686e8f223d0faf0c3a680f66ca761295596efbb48aeed823ce9556a"
+    },
+    {
+      "path": "extensions/SLC7A2_calibration_2026-12-16/code/cohort_measurement_engine.py",
+      "analysis_source": "SLC7A2_calibration_2026-12-16/code/cohort_measurement_engine.py",
+      "sha256": "38c81fdee2d8464e6595b7fc76fe6074440bcae09d4b50782a135047c1e208a3"
+    },
+    {
+      "path": "extensions/SLC7A2_calibration_2026-12-16/code/initialize_calibration.py",
+      "analysis_source": "SLC7A2_calibration_2026-12-16/code/initialize_calibration.py",
+      "sha256": "1823e91e6cf913b21f4785a672196f50c40b66161194029ce68b9f13e405945e"
+    },
+    {
+      "path": "extensions/SLC7A2_calibration_2026-12-16/code/plot_calibration.py",
+      "analysis_source": "SLC7A2_calibration_2026-12-16/code/plot_calibration.py",
+      "sha256": "7ae03091b5588556b53762f2990f2d69361e574eccb02f1abc794a7b0c1a6ec4"
+    },
+    {
+      "path": "extensions/SLC7A2_calibration_2026-12-16/code/plot_cohort.py",
+      "analysis_source": "SLC7A2_calibration_2026-12-16/code/plot_cohort.py",
+      "sha256": "a01d9909a5de2408444d4cc64dbbc9af4100926b8cc858ffe85d452475734ee7"
+    },
+    {
+      "path": "extensions/SLC7A2_calibration_2026-12-16/design_review/audit_r4_expression_inputs.py",
+      "analysis_source": "SLC7A2_calibration_2026-12-16/design_review/audit_r4_expression_inputs.py",
+      "sha256": "81026efedeceee30b8929d3c554782dba8e609783f9c7c480c8a03b7d76a0d98"
+    },
+    {
+      "path": "extensions/SLC7A2_calibration_2026-12-16/design_review/run_legacy_T07_safety_audit.py",
+      "analysis_source": "SLC7A2_calibration_2026-12-16/design_review/run_legacy_T07_safety_audit.py",
+      "sha256": "2302bdf1a9b3e36047094c39b2cabd420ecf80456b8e03d00eb89ceb83ea07d5"
+    },
+    {
+      "path": "extensions/SLC7A2_calibration_2026-12-16/legacy_r4_input_audit/copied_r4_fit_definition.py",
+      "analysis_source": "SLC7A2_calibration_2026-12-16/legacy_r4_input_audit/copied_r4_fit_definition.py",
+      "sha256": "25d2f5b6630b3494c2c9fc19f70cf76a777306b25362670340c23dc8a6a20898"
+    },
+    {
+      "path": "extensions/SLC7A2_calibration_2026-12-16/independent_qc/independent_gate_audit.py",
+      "analysis_source": "SLC7A2_calibration_2026-12-16/independent_qc/independent_gate_audit.py",
+      "sha256": "823828699bc745d7c425fac67b2365fdd2d6e5759ec0525a4d0ee2cab037f039"
+    },
+    {
+      "path": "extensions/Methylation_purity_coverage_pilot_2026-12-16/requirements.txt",
+      "analysis_source": "Methylation_purity_coverage_pilot_2026-12-16/requirements.txt",
+      "sha256": "b70223298d88fd8a41f1f3dafb307d3a0206542f7a2418cd249cd18bad32d367"
+    },
+    {
+      "path": "extensions/Methylation_purity_coverage_pilot_2026-12-16/code/run_pilot.py",
+      "analysis_source": "Methylation_purity_coverage_pilot_2026-12-16/code/run_pilot.py",
+      "sha256": "0f3d4f086e82a71bfd3217eb473edaba7e972a2619a23a23a539b1af2d75e524"
+    },
+    {
+      "path": "extensions/Methylation_purity_coverage_pilot_2026-12-16/code/pilot_guard.py",
+      "analysis_source": "Methylation_purity_coverage_pilot_2026-12-16/code/pilot_guard.py",
+      "sha256": "082b1745e50c3a83657fdbad9da4acd5757aae911d4afb2f1ffb6d0e2497f7a2"
+    },
+    {
+      "path": "extensions/Methylation_purity_coverage_pilot_2026-12-16/code/bigwig_pilot.py",
+      "analysis_source": "Methylation_purity_coverage_pilot_2026-12-16/code/bigwig_pilot.py",
+      "sha256": "cec722debaac51e7ad0bb9b1a785b97fac75c351d0b765315bdd0a39eee0fdba"
+    },
+    {
+      "path": "extensions/Methylation_purity_coverage_pilot_2026-12-16/code/design_precision.py",
+      "analysis_source": "Methylation_purity_coverage_pilot_2026-12-16/code/design_precision.py",
+      "sha256": "e6fae76b98d2f57597dbf8a4ba72372dc26ddacbe87ede4a4da858cd5f63324c"
+    },
+    {
+      "path": "extensions/Methylation_purity_coverage_pilot_2026-12-16/code/summarize_purity.py",
+      "analysis_source": "Methylation_purity_coverage_pilot_2026-12-16/code/summarize_purity.py",
+      "sha256": "2040f756ef70947edb21f6248f1597a142b5ccb2cdfd1f5edda42f2a51a74de7"
+    },
+    {
+      "path": "extensions/Methylation_purity_resolution_AA_2026-12-16/requirements.txt",
+      "analysis_source": "Methylation_purity_resolution_AA_2026-12-16/requirements.txt",
+      "sha256": "cc4419e9c6843dc117b6493b79a1ff6482a6ed85392aea82e833c7e4cbcee31e"
+    },
+    {
+      "path": "extensions/Methylation_purity_resolution_AA_2026-12-16/code/run_pipeline.py",
+      "analysis_source": "Methylation_purity_resolution_AA_2026-12-16/code/run_pipeline.py",
+      "sha256": "aa17d1c3e50eb0a5e632807648e8be45ee5b1e548dd6e98a9383cccb9d7166ac"
+    },
+    {
+      "path": "extensions/Methylation_purity_resolution_AA_2026-12-16/code/prepare_metadata.py",
+      "analysis_source": "Methylation_purity_resolution_AA_2026-12-16/code/prepare_metadata.py",
+      "sha256": "cc6fff630d080b515cdf9e87b9aa3698a89de297daf6693e3e8c3211b09ff928"
+    },
+    {
+      "path": "extensions/Methylation_purity_resolution_AA_2026-12-16/code/phase_guard.py",
+      "analysis_source": "Methylation_purity_resolution_AA_2026-12-16/code/phase_guard.py",
+      "sha256": "4f574a04bf0ad06fa42e8847a2d9aacacaebd204fddacd066713e62ea3b28347"
+    },
+    {
+      "path": "extensions/Methylation_purity_resolution_AA_2026-12-16/code/extract_regions.py",
+      "analysis_source": "Methylation_purity_resolution_AA_2026-12-16/code/extract_regions.py",
+      "sha256": "0b0908eca288dde8071bde677e7018c0282e3266a2768a2b1a1885dd0eb1a9bc"
+    },
+    {
+      "path": "extensions/Methylation_purity_resolution_AA_2026-12-16/code/bigwig_independent_decoder.py",
+      "analysis_source": "Methylation_purity_resolution_AA_2026-12-16/code/bigwig_independent_decoder.py",
+      "sha256": "0abd3e423e62363905d0a07bef3a2a1a9d72bb6e656f6ef04bf72fc4bc8201c3"
+    },
+    {
+      "path": "extensions/Methylation_purity_resolution_AA_2026-12-16/code/bigwig_range_reader.py",
+      "analysis_source": "Methylation_purity_resolution_AA_2026-12-16/code/bigwig_range_reader.py",
+      "sha256": "ccf064402ca1bd8380b6068ba5e0ed3ca6ee934976122e311ef2ce4a220bf734"
+    },
+    {
+      "path": "extensions/Methylation_purity_resolution_AA_2026-12-16/reference_validation/code/infer_targets.py",
+      "analysis_source": "Methylation_purity_resolution_AA_2026-12-16/reference_validation/code/infer_targets.py",
+      "sha256": "d7c415c2a3738ecb1c08c75baedecda82d9419596849cf68017af6ca076171c0"
+    },
+    {
+      "path": "extensions/Methylation_purity_resolution_AA_2026-12-16/reference_validation/code/mixture_inference.py",
+      "analysis_source": "Methylation_purity_resolution_AA_2026-12-16/reference_validation/code/mixture_inference.py",
+      "sha256": "414efa000d1421bcb48513bbc977bd031ee038e4d707036744de58f8222dd409"
+    },
+    {
+      "path": "extensions/Methylation_purity_resolution_AA_2026-12-16/exposure_measurement/measurement_core.py",
+      "analysis_source": "Methylation_purity_resolution_AA_2026-12-16/exposure_measurement/measurement_core.py",
+      "sha256": "ebe88568121896effef7a15286fcdf251181b72221d9e519ed19d289e37c800d"
+    },
+    {
+      "path": "extensions/Methylation_purity_resolution_AA_2026-12-16/exposure_measurement/run_exposure.py",
+      "analysis_source": "Methylation_purity_resolution_AA_2026-12-16/exposure_measurement/run_exposure.py",
+      "sha256": "7fdb4ade39c996cfe1c5cdec0e288e095334a136ea0383c944a6e1cdb1d29b66"
+    },
+    {
+      "path": "extensions/Methylation_purity_resolution_AA_2026-12-16/aa_analysis/conditional_aa.py",
+      "analysis_source": "Methylation_purity_resolution_AA_2026-12-16/aa_analysis/conditional_aa.py",
+      "sha256": "d0aa694f0fbb44a50fe81b2a7641cc5467c337c5762c64768e19de3e9be22b1d"
+    },
+    {
+      "path": "extensions/Methylation_purity_resolution_AA_2026-12-16/aa_analysis/synthetic_checks.py",
+      "analysis_source": "Methylation_purity_resolution_AA_2026-12-16/aa_analysis/synthetic_checks.py",
+      "sha256": "4d41a5b5f8b9893170d5aa48f0c420261c3d4dde01d17fb91e7189628f128f63"
+    },
+    {
+      "path": "extensions/Cysteine_public_data_audit_2026-12-16/code/run_audit.py",
+      "analysis_source": "Cysteine_public_data_audit_2026-12-16/code/run_audit.py",
+      "sha256": "53ed7f7f83a2021b0ca6ef6dabfc560e5189dcaa8c983780c282d7929f21c50d"
+    },
+    {
+      "path": "extensions/Cysteine_public_data_audit_2026-12-16/code/audit_sources.py",
+      "analysis_source": "Cysteine_public_data_audit_2026-12-16/code/audit_sources.py",
+      "sha256": "9a99d5186baa4c567bcf831184321ad91277a06bb02cce5c76ea4237bb56d6dd"
+    }
+  ]
+}

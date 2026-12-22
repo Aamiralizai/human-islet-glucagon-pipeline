@@ -1,0 +1,242 @@
+{
+  "revision": "v1.0.0",
+  "files": [
+    {
+      "name": "Figure1.svg",
+      "bytes": 10517,
+      "sha256": "0298c72934b64de257afa3598dd39280f13d3c6e2398791836ccc92089652568"
+    },
+    {
+      "name": "Figure2.svg",
+      "bytes": 182332,
+      "sha256": "96232120094f4265591d87146d422bc3abaa9925488f9a791c84ff040f99fadd"
+    },
+    {
+      "name": "Figure3.svg",
+      "bytes": 75377,
+      "sha256": "a9eccf4637f068430a0eec5db50c6ed0f3272243dbe9a1843ea282ebb7b6e565"
+    },
+    {
+      "name": "Figure4.svg",
+      "bytes": 81391,
+      "sha256": "e8124dfe56fec96489de0ab45b15a69683d95c4c68f123116dc872ab5d336e0e"
+    },
+    {
+      "name": "READ_FIRST.md",
+      "bytes": 2476,
+      "sha256": "4a4b59e870127cf2cdca9a9bcab4517c4ea9a6d7222a09d36106e3d16c7ded08"
+    },
+    {
+      "name": "SupplementFigure1.svg",
+      "bytes": 868926,
+      "sha256": "6f3e43fcae1d9b315a091faafb5d9daa68c31ca3e3d973ecbea71481bfca1ae9"
+    },
+    {
+      "name": "SupplementFigure10.svg",
+      "bytes": 133949,
+      "sha256": "e493429d8ae135b9e58fc14762e6a19740a7140b0fc563670cce86875b5d5081"
+    },
+    {
+      "name": "SupplementFigure11.svg",
+      "bytes": 275780,
+      "sha256": "7d644cf0b4eeb64c972bc66b08f8a36adcefc9b635339ad50caa9ec881c5a649"
+    },
+    {
+      "name": "SupplementFigure12.svg",
+      "bytes": 78564,
+      "sha256": "6ba2878a595e1cb96e00df3c8642f6923d010b2eb5fd357b3c697bfde6e25130"
+    },
+    {
+      "name": "SupplementFigure2.svg",
+      "bytes": 138966,
+      "sha256": "22ef652a3a44e59f9f6a18a88b5a85d239638ac75c5c5fdcb4968a77c3b90d08"
+    },
+    {
+      "name": "SupplementFigure3.svg",
+      "bytes": 52919,
+      "sha256": "612f36dbeced986a10e524c84dd4ce3d11e3eb3f0061f6a36bace2ef6041cb19"
+    },
+    {
+      "name": "SupplementFigure4.svg",
+      "bytes": 166414,
+      "sha256": "9ffab6d41ff4d8d864fca7d23974e7ba887cb735a9527af2ac469d468ee66c50"
+    },
+    {
+      "name": "SupplementFigure5.svg",
+      "bytes": 114732,
+      "sha256": "d3a22c083cc8cfc71e820e00c875c46141eb3f35ba6a7a34b9509f74ddf33ef6"
+    },
+    {
+      "name": "SupplementFigure6.svg",
+      "bytes": 160163,
+      "sha256": "14d4cd51c20142311f0a0a09c26dced0ec61d951e23e370fb05d974b56e4d41c"
+    },
+    {
+      "name": "SupplementFigure7.svg",
+      "bytes": 279397,
+      "sha256": "e2964fc46478e0020394aeb2769a09241a3a7ed33932217341f90b3cb5309939"
+    },
+    {
+      "name": "SupplementFigure8.svg",
+      "bytes": 227458,
+      "sha256": "2d47fe9a985d37fee101936623e9af6eb64a1b30e1bd2540d1a31d6f27de0141"
+    },
+    {
+      "name": "SupplementFigure9.svg",
+      "bytes": 72783,
+      "sha256": "5702a25c84cc1c9dae89615e42484051c162da1929fe7283970e0ea8b127e73c"
+    },
+    {
+      "name": "Supplementary_data_r5.zip",
+      "bytes": 75089,
+      "sha256": "d6efd0b024773d10cccfc8512cce7377b7b7493392d0ae03b1448c5d896743fa"
+    },
+    {
+      "name": "figures_pdf/Figure1.pdf",
+      "bytes": 75524,
+      "sha256": "36e104f7728e7947db0b8c2664b99345d5904029ca47617d9fa94bbc1e64ccc2"
+    },
+    {
+      "name": "figures_pdf/Figure2.pdf",
+      "bytes": 144690,
+      "sha256": "a671e146ff1ff3a696d6ace53732dae3032b5258c785bc5501f565f44bf977eb"
+    },
+    {
+      "name": "figures_pdf/Figure3.pdf",
+      "bytes": 86503,
+      "sha256": "ab1dd9d8bcd740e8e4fae5a98646adf92fe1592d5bd5d10d91da847dc1f05b86"
+    },
+    {
+      "name": "figures_pdf/Figure4.pdf",
+      "bytes": 89781,
+      "sha256": "eb8fc7aef5566d70b45d50976ac9642f9fab25850cbcf1bd52a44930e860612b"
+    },
+    {
+      "name": "figures_pdf/SupplementFigure1.pdf",
+      "bytes": 1663558,
+      "sha256": "5dfc0c3457fbc8715acdcc6592f726f43c14150ef238be3e52d45d74cd54dfef"
+    },
+    {
+      "name": "figures_pdf/SupplementFigure10.pdf",
+      "bytes": 128743,
+      "sha256": "ff75231131352ef963cedf3feb188998aa3468c58a9891343ec96a13923ca789"
+    },
+    {
+      "name": "figures_pdf/SupplementFigure11.pdf",
+      "bytes": 290670,
+      "sha256": "bdd4ed0d76d1aa7a80ecbf50c33ee98a3f5c65e71fc0eff13e33106a60c7f17a"
+    },
+    {
+      "name": "figures_pdf/SupplementFigure12.pdf",
+      "bytes": 128349,
+      "sha256": "4779d0c7f6e41125c435fecef6acb03f0c9adbaaa608565ad58ef4bfa62a73b7"
+    },
+    {
+      "name": "figures_pdf/SupplementFigure2.pdf",
+      "bytes": 139587,
+      "sha256": "50b61314333799a85fa6647e0583450e797477c9a4118d373342a2d6438fd44f"
+    },
+    {
+      "name": "figures_pdf/SupplementFigure3.pdf",
+      "bytes": 65570,
+      "sha256": "a8cd4ea8534e034dd1ace25712a60f05b13ce7b5cda74839cc0070ad1c0fcd11"
+    },
+    {
+      "name": "figures_pdf/SupplementFigure4.pdf",
+      "bytes": 230243,
+      "sha256": "aac36172172aa2ad15e1bf8b889a9e90ba06e39d1fbea1a7997070e79c9686fe"
+    },
+    {
+      "name": "figures_pdf/SupplementFigure5.pdf",
+      "bytes": 115213,
+      "sha256": "8ee76cd5d7b32c3edbe1cc25b5f3555b14342c88a18e09e94671ab871004d9ae"
+    },
+    {
+      "name": "figures_pdf/SupplementFigure6.pdf",
+      "bytes": 267492,
+      "sha256": "e0076b89d3b5036316ab6beaa32c5864d391eee6e859bb24f39c8029bd2f71bd"
+    },
+    {
+      "name": "figures_pdf/SupplementFigure7.pdf",
+      "bytes": 398003,
+      "sha256": "0ee6ada3d04df17f65d80fd8ab89edf4fe4bd5d0b37ba1abb5de25b6e0d0c5a2"
+    },
+    {
+      "name": "figures_pdf/SupplementFigure8.pdf",
+      "bytes": 347770,
+      "sha256": "2cc9b99eb8f40508fa2029e2b93d2ec5f67ab6387366a84f96b8a5f413041f64"
+    },
+    {
+      "name": "figures_pdf/SupplementFigure9.pdf",
+      "bytes": 68644,
+      "sha256": "ed945fb3fac99c948dd9f56d2f5cd6f769262ff57e50935bb847aa71bf6b37d4"
+    },
+    {
+      "name": "Cover_letter_MolMetab_FINAL_r5_tracked.docx",
+      "bytes": 26333,
+      "sha256": "a0724992c965a086dfd8db18fe03b25de9c8f3e43e7ddd781eae56b7f9f212e3"
+    },
+    {
+      "name": "Highlights_MolMetab_FINAL_r5_tracked.docx",
+      "bytes": 37217,
+      "sha256": "e8dfc8d83fd51c25c2809edd101b274bf497315e2cec3c1ed22cffd4c66a81e8"
+    },
+    {
+      "name": "Manuscript_MolMetab_FINAL_r5_tracked.docx",
+      "digest_type": "manuscript",
+      "sha256": "b9434b1b4da968249b65f7cfb96f646db630c1296d3ef3ecea8e9fd76630238e"
+    },
+    {
+      "name": "Supplement_MolMetab_FINAL_r5_tracked.docx",
+      "bytes": 9091861,
+      "sha256": "4f224cfade294ad01a8e3a183c916dafb4f94c91c3ea3e9e6de10f57ad2bbd7d"
+    },
+    {
+      "name": "upload_copies/Cover_letter_MolMetab_FINAL_r5_upload.docx",
+      "bytes": 30272,
+      "sha256": "88eb504795bc485949ad533b20b3ce6752a54fde887152c0a135b58e261d6b9d"
+    },
+    {
+      "name": "upload_copies/Highlights_MolMetab_FINAL_r5_upload.docx",
+      "bytes": 27427,
+      "sha256": "1e9f28e705f47e09b9bdf6072d538d5bc3ba1cf9d937cb18b6d621e508eeb37a"
+    },
+    {
+      "name": "upload_copies/Manuscript_MolMetab_FINAL_r5_upload.docx",
+      "digest_type": "manuscript",
+      "sha256": "816d52e79e7c3e2cdff00056dc095f5e1b31f01ec2a19aa3e01cde56bb733b8b"
+    },
+    {
+      "name": "upload_copies/Supplement_MolMetab_FINAL_r5_upload.docx",
+      "bytes": 7896512,
+      "sha256": "115dd15fe9bb93f5baff7ea0634e85739cf8a54e1d4896b43c919a345766fd0f"
+    }
+  ],
+  "aggregate_reference_tables": {
+    "T07_corrected.tsv": 108,
+    "gene_model_before_after.tsv": 108,
+    "programme_models.tsv": 9,
+    "programme_posthoc.tsv": 2,
+    "physiology_models.tsv": 31,
+    "methylation_models.tsv": 13
+  },
+  "core_figures": {
+    "Figure2.svg": "Figure2.svg",
+    "Figure3.svg": "Figure3.svg",
+    "Figure4.svg": "Figure4.svg",
+    "SupplementFigure11.svg": "Figure1.svg",
+    "SupplementFigure12.svg": "Figure5.svg",
+    "SupplementFigure1.svg": "SupplementFigure1.svg",
+    "SupplementFigure2.svg": "SupplementFigure2.svg",
+    "SupplementFigure3.svg": "SupplementFigure3.svg",
+    "SupplementFigure5.svg": "SupplementFigure5.svg"
+  },
+  "extension_figures": [
+    "SupplementFigure4.svg",
+    "SupplementFigure6.svg",
+    "SupplementFigure7.svg",
+    "SupplementFigure8.svg",
+    "SupplementFigure9.svg",
+    "SupplementFigure10.svg"
+  ]
+}

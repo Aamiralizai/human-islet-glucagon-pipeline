@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the finalized software release and originating data resources. See CITATION.md before using this template."
+title: "T2D glucagon integrative analysis pipeline"
+type: software
+version: "v1.0.0"
+abstract: >-
+  Reproducible downstream analysis of human-islet glucagon responses,
+  clinical and molecular associations, estimator simulations, source audits,
+  and a related external alpha-cell exocytosis endpoint from declared inputs.
+keywords:
+  - human islets
+  - glucagon
+  - type 2 diabetes
+  - amino acid response
+  - reproducibility

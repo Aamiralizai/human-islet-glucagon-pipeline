@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-17",
+  "revision": "focused r5",
+  "platform": "Windows Python 3.13.11",
+  "core_stages_passed": 15,
+  "core_checks_passed": 22,
+  "frozen_source_inputs": 198,
+  "processed_evidence_fixtures": 45,
+  "comparison": [
+    {
+      "scope": "curated public aggregate tables",
+      "compared_count": 34,
+      "passed": true,
+      "rtol": 1e-10,
+      "atol": 1e-12
+    },
+    {
+      "scope": "all 72 analytical tables",
+      "compared_count": 72,
+      "passed": true,
+      "rtol": 1e-10,
+      "atol": 1e-12
+    }
+  ],
+  "focused_submission_files": 20,
+  "supplementary_archive_verified_members": 47,
+  "focus_note": "Downstream replay used the archived core definitions. The SSTR3 correction and r5 extensions are shipped as verified frozen evidence and source code.",
+  "final_packaging_recheck": {
+    "date": "2026-12-19",
+    "checks_passed": 22,
+    "core_tables": 72,
+    "scope": "Archived 17 December core outputs, primary donor-level arithmetic, rendering and tables checked against the frozen inputs and reference outputs.",
+    "submission_files": 22,
+    "main_figures": 4,
+    "supplementary_figures": 12
+  }
+}

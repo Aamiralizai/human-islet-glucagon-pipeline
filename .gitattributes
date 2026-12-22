@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.tsv text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+*.svg text eol=lf
+
+reference_results/r5/*.tsv -text

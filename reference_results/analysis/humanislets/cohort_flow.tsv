@@ -1,0 +1,9 @@
+stage	rows	unique_donors
+all clinical donors	547	547
+all alpha cell condition rows	177	102
+alpha at 5 mM glucose	99	99
+adult age at least 18 years	95	95
+exclude reported T1D	89	89
+finite total exocytosis	86	86
+finite HbA1c	77	77
+complete age sex BMI	77	77

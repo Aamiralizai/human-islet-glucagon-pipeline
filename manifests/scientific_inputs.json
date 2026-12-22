@@ -1,0 +1,1642 @@
+{
+  "schema_version": 1,
+  "scope": "Frozen input checksums. Donor-specific paths are supplied in the authorized private input manifest.",
+  "source": [
+    {
+      "path": "Public_data_search_2026-11-23/portals/table_donor.csv",
+      "bytes": 110964,
+      "sha256": "16e7357a13f679349387a5c6853720ae7ef8e0387c879db5ad44169c95d05dd6",
+      "kind": "locally acquired external data"
+    },
+    {
+      "path": "Public_data_search_2026-11-23/portals/table_ephys_donor.csv",
+      "bytes": 81792,
+      "sha256": "b36f4cb80e208396c64858e7c1085e9512be96e01387cc12cf1d934fb633b37d",
+      "kind": "locally acquired external data"
+    },
+    {
+      "path": "Validation_audit_2026-11-20/metadata/metadata_alternative_models.tsv",
+      "bytes": 986,
+      "sha256": "da196010d07fe79f8201f9ba1fc742afa083212ed68ea1c5a946e44caed459d1",
+      "kind": "frozen processed input"
+    },
+    {
+      "path": "Validation_audit_2026-11-20/sensitivity/AA_only_eligibility_models.tsv",
+      "bytes": 2239,
+      "sha256": "bbfd9975d88c804138b190efd3b0a3e9b8655af10914e63ad86e4362ee3ba1e7",
+      "kind": "frozen processed input"
+    },
+    {
+      "path": "Validation_audit_2026-11-20/sensitivity/frozen_donor_ids.tsv",
+      "bytes": 1353,
+      "sha256": "91bfc2dbb6de1effbea6501a51b8e2b5c1112e1801511e479d00d20c9c2c06d6",
+      "kind": "frozen processed input"
+    },
+    {
+      "path": "Validation_audit_2026-11-20/sensitivity/protocol_window_sensitivity.tsv",
+      "bytes": 5186,
+      "sha256": "095f8f41c280aaf9e83fc65e3bbf7411b3a3fbc61d7860aabf9cd5db4286414c",
+      "kind": "frozen processed input"
+    },
+    {
+      "path": "Validation_audit_2026-11-20/source_audit/source_audit_summary.json",
+      "bytes": 2302,
+      "sha256": "f803e3265d0377d99a1e5d7cc735b4686a2e955fcedb00080ac73994688e926f",
+      "kind": "frozen processed input"
+    },
+    {
+      "path": "code/data/processed/perifusion_long.tsv.gz",
+      "bytes": 583620,
+      "sha256": "b68ecd4d8b93589bf61e4aeb84d0fbc3a4eb07614a575c1c96793fd3a1774066",
+      "kind": "frozen processed input"
+    },
+    {
+      "path": "code/data/processed/perifusion_runs.tsv",
+      "bytes": 31773,
+      "sha256": "438d71434dfefe7fbe4764dfdc3d62fd000286e5d847ff3c547a5b09256d3971",
+      "kind": "frozen processed input"
+    },
+    {
+      "path": "private_assay_input/input-001.csv",
+      "bytes": 7717,
+      "sha256": "30fd3e0e1b2e9bf0c409df1328237ee54aa427bd1c8a8bb09d39658150ce429b",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-002.csv",
+      "bytes": 8004,
+      "sha256": "386734bb6f1b036505f93488e6c1762a7d70b3b4d6ae1c6b799911ded8a40b78",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-003.csv",
+      "bytes": 7824,
+      "sha256": "547aeb39296df1be6b0eea5e16d92e3031d1d016ad842b4dfbb1f848bbe5a27f",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-004.csv",
+      "bytes": 7545,
+      "sha256": "ffe7eaedfd9bf3d5f62db10a65eed306aea34062390bdcae951c915bfc568ffd",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-005.csv",
+      "bytes": 7497,
+      "sha256": "04c6ac1e649d365a2cb9844d418183a892893ecdbb924bfdf454a4aae6446562",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-006.csv",
+      "bytes": 7737,
+      "sha256": "219f5170d164d396851b1487b4ace0a9aa17f314fc710fbf27f941e4ae6d89bc",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-007.csv",
+      "bytes": 7731,
+      "sha256": "e2666170f84e05d8cf9e32d3f2a4f7f329ecd242a49553748b79760cb8524838",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-008.csv",
+      "bytes": 7721,
+      "sha256": "e2360652c05efba3e98f32b959ecf0421594deb036ce9c455700b205216a672f",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-009.csv",
+      "bytes": 7704,
+      "sha256": "bebf7024efc113fe053f7ebc776db0a2655f5572ab2b0f630068ced5f52bb529",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-010.csv",
+      "bytes": 8321,
+      "sha256": "d1fc9e915525b526b2e04e2c6b154cb6f2aa077b43bdf5e3219c671585fd1745",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-011.csv",
+      "bytes": 7555,
+      "sha256": "50bcf56a2ba81f0e7f6e20f444cfd65be217076449aff2a745c0ee85502bef18",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-012.csv",
+      "bytes": 7315,
+      "sha256": "eb6c7eba9bcff0b5a7387c60150bf5d09718b6a94b5cbe9bdd757812dfcfa72f",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-013.csv",
+      "bytes": 7686,
+      "sha256": "989372e6128cfdf8c1179b5486ff4b151dbd01500a7f318d59c3b15fa3bd4d21",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-014.csv",
+      "bytes": 7485,
+      "sha256": "52c763220145b13d0350716736693d53671a3a9f84bb1a3b8d7fd8c5e4b4dba3",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-015.csv",
+      "bytes": 7589,
+      "sha256": "40b4cf0a14ffe66eb96b0d043639cf9127df8acd9657d63ee5b74ee23a6395d0",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-016.csv",
+      "bytes": 7527,
+      "sha256": "8438ed610e9b70b17c670c287886a2aee9d22d56f9d8c5be0dce49dce598685f",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-017.csv",
+      "bytes": 7731,
+      "sha256": "2e02a6dcfa4f7d04e39973cbbc1cac33f35bcf16e7ca0ec0ef93b0438047d1cd",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-018.csv",
+      "bytes": 7747,
+      "sha256": "a473fb8fef82ebc28de1e8f03396a1a5443e3ec4a87215a863ac96ebfc14c774",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-019.csv",
+      "bytes": 7718,
+      "sha256": "f95b407ca2b3aeec234dab744842e305246d693f473c257c817de09392ac437d",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-020.csv",
+      "bytes": 7695,
+      "sha256": "13a0142b37da39649cd8f7eed4ddbbf3ce1d1017eb605646acdbed871570d06d",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-021.csv",
+      "bytes": 4924,
+      "sha256": "ac87769713355ecf610bde7cc0e0dd68796d9aaf618a77b1fcf27abd5285cce1",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-022.csv",
+      "bytes": 6142,
+      "sha256": "e4475f66478e3cfe2ea6b8571092d485316745ff75c32943a0c7434b05187d27",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-023.csv",
+      "bytes": 6007,
+      "sha256": "78dd5ff1a6081c859092798fe1c5a7d097d4ff5fcf40988f8747256fb03e6b1b",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-024.csv",
+      "bytes": 7713,
+      "sha256": "aebb57e9409ad3a7b48b9b443adf982d9e98e595ae58e53b75f7132efdbd17f4",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-025.csv",
+      "bytes": 7526,
+      "sha256": "e5cfdc5c1ef6a0fd11a805a1c21609be61e4261aa4470e9c277487cab7565557",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-026.csv",
+      "bytes": 7756,
+      "sha256": "14116f906a01913aaacf40e9b628a3568907b310b388b410b3e262b92d030a75",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-027.csv",
+      "bytes": 6966,
+      "sha256": "14665ee611a8a165eb8fa7dc73491b0231aec0c102baeccd0e6bf08d45580744",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-028.csv",
+      "bytes": 7473,
+      "sha256": "9544809be2d3331d600522f7b55535c5099fbe1cc09613a8c98478a0bd371bc2",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-029.csv",
+      "bytes": 7447,
+      "sha256": "47a6a6a1c28b225899e25257a904b826cd7f50e715b125f4e5293c5e71c8389e",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-030.csv",
+      "bytes": 7434,
+      "sha256": "862d1a8f1567aa2e1952330dc473b11d34db60f37341cead27db2e6df2ff0cd7",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-031.csv",
+      "bytes": 7447,
+      "sha256": "b0447615697bf71da4491dfb8c63bd357efbae178e3b78d59e25327a2c4c4ff2",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-032.csv",
+      "bytes": 7432,
+      "sha256": "414f965f756d66d418bfe9c0cfdd2c96e1ab0e897add0e4d3a69e69328655023",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-033.csv",
+      "bytes": 7393,
+      "sha256": "f7318f9f74b1eb7ca080555775a91e51f24bdc8cd918fbcd907ba4e98ab26811",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-034.csv",
+      "bytes": 7467,
+      "sha256": "bf1cc89650693cde29d86d016d159f9fc39faadfe6ceb2b4c52b42f366f6aaff",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-035.csv",
+      "bytes": 6946,
+      "sha256": "d8451bab2b18701dd37d7789fe2a6783ab358bf148926fb344d45348759f61de",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-036.csv",
+      "bytes": 6943,
+      "sha256": "30c3743c46504fad2ba802bb27c144469fab0108c2b14c7cfa1a2739ebd2174d",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-037.csv",
+      "bytes": 6949,
+      "sha256": "15831e93bdcbe4d2d929cb69c766e7f3b2749e7728f82d2221902dd20fd1af1e",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-038.csv",
+      "bytes": 7689,
+      "sha256": "88a3d0158a48b4cc13a4f57a77e47e667d8d57a2d8651ec80c4d40f2dc3df12d",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-039.csv",
+      "bytes": 7404,
+      "sha256": "e73ce8bb52b72abfca3df1d957b3fe3ab0054681f9d5fbf7975cc0889f4541a8",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-040.csv",
+      "bytes": 6945,
+      "sha256": "3eab74f87e83af035e1afb887058efb24bc39c0d2422cb522242b4f1dd3132cc",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-041.csv",
+      "bytes": 7312,
+      "sha256": "7dea97f0189a297932fcdebba75377fa21f5dd7e9044fef1862921e51363b2f5",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-042.csv",
+      "bytes": 7330,
+      "sha256": "42aa71ce9b7fc58311cbcfc6bc3f76f56fb6bd70603bafba06f51284b4f82f14",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-043.csv",
+      "bytes": 7305,
+      "sha256": "59600ef36990158815cab6efd206b14c5ee4bde28ca7889dc1660140b91d3209",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-044.csv",
+      "bytes": 6905,
+      "sha256": "b867e89269f000a88f6b917d3647cdc0b1f5240d9291d2c25a7eb4da1f60de93",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-045.csv",
+      "bytes": 7369,
+      "sha256": "3ccab90140d1188d1f05e24bde611cbc5d35ca15940cf4e4ecf5dece463a3271",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-046.csv",
+      "bytes": 6887,
+      "sha256": "f7e41acfdf27c06a1bfbc50468471c675059e52aa02c77ec1a847bb392c6eaf0",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-047.csv",
+      "bytes": 6952,
+      "sha256": "583d213c454c9ae75710aa088e6c2328fc8930131a0bde870503e343d3d7a8c4",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-048.csv",
+      "bytes": 6903,
+      "sha256": "21af6a6531c691ddfda8caa3367921f0f32ebe65e18eb0b9e066da64b9ec0047",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-049.csv",
+      "bytes": 6896,
+      "sha256": "1a0efd3d1ac7e00e5b26797e2a5c210bcfc8fd82698b9e618ac458ed399724db",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-050.csv",
+      "bytes": 6911,
+      "sha256": "009a9b1271cb1786496778e2bb2395089c5b8ef154a6a24ff5ab20e9554c69dd",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-051.csv",
+      "bytes": 7364,
+      "sha256": "b5572e36f09bea91222b677837ef5b06947c8bf23f15d929a8e04ec16caeae9f",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-052.csv",
+      "bytes": 7368,
+      "sha256": "7a3040e1fbf295e47e3a320be37fe2c3b4944a0826a8c47fa9b73e3f5902c751",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-053.csv",
+      "bytes": 7391,
+      "sha256": "bd47f1a12162f303ae3b9615429c27532de205ec18b86f087f9a5972e622545a",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-054.csv",
+      "bytes": 7414,
+      "sha256": "6339e324e17ac27dbe67449f41e3a4eb28ce11069ab7dcfa28eaade021c303f4",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-055.csv",
+      "bytes": 7421,
+      "sha256": "1db36152e3ae5ba651bf2f5672ab842e9f2bf347c12652922f3111ad950704cf",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-056.csv",
+      "bytes": 7509,
+      "sha256": "c014461ed3f6dc9debf9863818efaa36067ed126bc487b7419018429e76f2e96",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-057.csv",
+      "bytes": 7382,
+      "sha256": "aa6f80b4786757186db6e502b4f1c4aa6562a67c794559627a3ffc86f7f094d4",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-058.csv",
+      "bytes": 7590,
+      "sha256": "2840f828f52c23a50a8e893fbc259384188173984ca32c9bc632e65e6b23502a",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-059.csv",
+      "bytes": 7429,
+      "sha256": "bcf9f4d42c7828a35ad6e61ee6e1cd7949891e35967f81e5a9ccb43c7cc7f5ab",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-060.csv",
+      "bytes": 7442,
+      "sha256": "84d3d12243f0c7789dd6a7811084c3d230ed53cd5f5fb27b2cf34d833db3a766",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-061.csv",
+      "bytes": 6930,
+      "sha256": "28b17e3aeb9b7e5d7e79e3d674458f405482b024da49a25ab4aa72ecf2d5b9eb",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-062.csv",
+      "bytes": 7552,
+      "sha256": "17b39f2bcc6316831e8b53f62b716e0c068934ca686572415446c9a5301c962e",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-063.csv",
+      "bytes": 7387,
+      "sha256": "756d3c886412f7efda3750a73669c818eb4c2bc4b0c83f8b4e68b6ca18555f02",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-064.csv",
+      "bytes": 7400,
+      "sha256": "252cbc392c886401c7a04a4603c84d4e15431de7a80b810a69e9bf2b152a7814",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-065.csv",
+      "bytes": 7429,
+      "sha256": "be87c822eb45574f8179530c07735f9295793cdbf893545eba943ff2cec022dd",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-066.csv",
+      "bytes": 6351,
+      "sha256": "85eb25981102a4953593f3730d08a39cb393ea5928c985a54732536433dc9722",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-067.csv",
+      "bytes": 7421,
+      "sha256": "90a0a0809008e896aaf5a677f2c1875c2b4535f4e876866900fcfe57e18961f5",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-068.csv",
+      "bytes": 7365,
+      "sha256": "a45ac44dfee60662981bd0039295151c5f168a6b2faa21f9fa272afa5ee7da4a",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-069.csv",
+      "bytes": 7439,
+      "sha256": "2744949e2a9f3a1c84dea4d7c74c5b67c408144a560116b5918767d7da8997ef",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-070.csv",
+      "bytes": 7413,
+      "sha256": "9c4e5c5d8d13ca6db9d7a03de022f5aedb1d303caba2037ad706b46692844df8",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-071.csv",
+      "bytes": 7376,
+      "sha256": "c2860ee4ea1bb8fe4f0af00a5fceee40ba91665b65dc3db80005b3b12ff4dd5e",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-072.csv",
+      "bytes": 6180,
+      "sha256": "04ccac841e0820f3642e166ab094b9455453cae2d172f714979535d3c6d51eff",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-073.csv",
+      "bytes": 7435,
+      "sha256": "f605410a673b957c8ddb4dc7f49f1ab32dfcf44511dab18be8e38aefb8c23e4e",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-074.csv",
+      "bytes": 7530,
+      "sha256": "ec75957075affe61af12ac7e0331b89e0b750bcc3dbc570b31cb43f55f88a9c0",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-075.csv",
+      "bytes": 7483,
+      "sha256": "511b3e74c2873611c7be069862ae5b5d5daf0fb5bb2b67ad0729eeeaa8e8092a",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-076.csv",
+      "bytes": 6951,
+      "sha256": "aa7b0499da8b91782859ff2024bed1ed64d87d0e22d7792c92ce6d9adcc47309",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-077.csv",
+      "bytes": 7470,
+      "sha256": "2403304ce30b684a87a41c7c1dba1d672b59a8950b8888f08f1d7ae0dc873856",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-078.csv",
+      "bytes": 7515,
+      "sha256": "06549f01f272dc66de47ece30c8ef9618e3bede57e88913ec9bdb28f81791171",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-079.csv",
+      "bytes": 7482,
+      "sha256": "776426c64c26374a050c7fcf59f1e71681291c7cb52a5574bcf9f0035f9a8d79",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-080.csv",
+      "bytes": 7501,
+      "sha256": "36c16481acd360b65d7df48f43c2fd88bf7c6ac8b729bdeb2d0e7b45e77f4cd5",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-081.csv",
+      "bytes": 7548,
+      "sha256": "62eab635dcb8f699ed1a62039a5a74e31d8dccc2c2ff2c4492a3f28e5bfc22d0",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-082.csv",
+      "bytes": 7375,
+      "sha256": "1071dfe5376619fe31c67027c61b2c8b9c9a92154d5f4ec81ed6f1520683c8c5",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-083.csv",
+      "bytes": 7453,
+      "sha256": "13ec71e95f9e804444c7ce9db2098c052a58abcac46f79f0d849db09ccccb0b9",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-084.csv",
+      "bytes": 7328,
+      "sha256": "4850ca57d250f375fde372e2fd0e291a78616ca7c83e020e1c284c9501cc5ee4",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-085.csv",
+      "bytes": 7495,
+      "sha256": "8b29c8304e489c70b6b4886a4fb7e1826fe21029ae12027a8a2b633933a69696",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-086.csv",
+      "bytes": 7380,
+      "sha256": "0dc8d29f95712931756830705b92656a6e2772fb36336eca8ae77d2b65e24830",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-087.csv",
+      "bytes": 7346,
+      "sha256": "bef8121043135648292cf0a5e132021bba7b257f19427df46a7adf5e20d4d19f",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-088.csv",
+      "bytes": 7499,
+      "sha256": "68c44980a82fae292d19eb129d3b94b53e7995bff00885dd34ee9cd74d04273e",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-089.csv",
+      "bytes": 7390,
+      "sha256": "559c4dedcfd569b4fe476538fa39f56af7b8f46b54c2dd36f3676342e9454d2b",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-090.csv",
+      "bytes": 7316,
+      "sha256": "d553b20a00db15fe1a5201735c4fcb5b4fc9a9c04f16deec2e717e922686c0df",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-091.csv",
+      "bytes": 7315,
+      "sha256": "f98e156b61f72f21171adf3b1e598c71fe086957e54db7425b933b2a65c15b33",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-092.csv",
+      "bytes": 7383,
+      "sha256": "be96008c30f16bd6964340e68f801069ca78523fdfa71d573e56ecf548a739f3",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-093.csv",
+      "bytes": 7471,
+      "sha256": "2dee93fe73383f7420d81366908eb4add24ac00f743221e583ca1bd6f99b6f40",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-094.csv",
+      "bytes": 7429,
+      "sha256": "201cf6b8fa54c1fbd1deffdea958158d20b7e31e77f724b53bf6af280f6690fc",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-095.csv",
+      "bytes": 7428,
+      "sha256": "7dba24015d7d0fba65479752a5c5e3c924ec14fbff2af6c0a325a8a984573fc7",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-096.csv",
+      "bytes": 7461,
+      "sha256": "10e0c8f9325f8dc985c3bba13b7e2ae1773095c7b28a691e895bf760568f40b8",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-097.csv",
+      "bytes": 7499,
+      "sha256": "7344bc807fbaf0bf5836cde9f9078bf63e855ede7e81c68bdea90950146f4202",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-098.csv",
+      "bytes": 7481,
+      "sha256": "1cb534fde04f4eeb6b5b8042668f01aeee4ba75b701f01c1ab6f2f00b11b156a",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-099.csv",
+      "bytes": 7425,
+      "sha256": "05111e13053adb76ebaa53b462cb20df8b2b2c1ca56a3af1ff724f11304e8342",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-100.csv",
+      "bytes": 7294,
+      "sha256": "60e698f012c85b924caa26e5db49e7c5e90ee0ad5dd534c1e516c7abf33275a0",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-101.csv",
+      "bytes": 7452,
+      "sha256": "eab9283ae1b52e67f64bec06959ab31e0c7e0df5fcbd456a9dc20b5dd03b9e3a",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-102.csv",
+      "bytes": 7407,
+      "sha256": "f309b8417f5dbd048b89c6cf872c7b625d2a325a4cee3f2f10d2ec66659b80c4",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-103.csv",
+      "bytes": 6912,
+      "sha256": "4c498438cafe4cfa4411c66866d6dbefb8a9bfd1fc258eabe7607b1759c4fd32",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-104.csv",
+      "bytes": 7438,
+      "sha256": "131f8ec20d01cea2eab0569d714e87d4e0e42e8917640fd9df45039ca650cc7d",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-105.csv",
+      "bytes": 7469,
+      "sha256": "3d216e472dabb42f33256bdcf306b85ab517599603b7384d96204e02b732988c",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-106.csv",
+      "bytes": 7427,
+      "sha256": "a8908b607edec1bbcd412889a751b5b229ac84ba47da63e861e1eadfcea6ebbc",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-107.csv",
+      "bytes": 7382,
+      "sha256": "161ba7400a7ce34a032d9d8e60f65d8721b549a8bcb3524a29750690a9fe74fe",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-108.csv",
+      "bytes": 7467,
+      "sha256": "5e5ea67cd506f81bb425df4bef2038d7e626c2ee93831abbcff5081db86fa8f3",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-109.csv",
+      "bytes": 7395,
+      "sha256": "fed83307903262c5dc82abf0e2e7843f9339b1ee16889dee164d25ffb79ea7f8",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-110.csv",
+      "bytes": 7422,
+      "sha256": "b3df169b23fe5084ff63b13edd3e28ed214d7ce1bf072ac27ca0dcd524ef875b",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-111.csv",
+      "bytes": 7420,
+      "sha256": "974ed74764a3c799c04881e9bc4457353c32f92705bd888e84c2b74caf32f265",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-112.csv",
+      "bytes": 7447,
+      "sha256": "4f2a2fb7e38d973295c4678db3d90d851d0e7f61c4d0dd50b91a56502a510934",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-113.csv",
+      "bytes": 7388,
+      "sha256": "aac557b1702132eae3d240849035e2813c6c6c21d14ed349d4d3d4e9118dd8e2",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-114.csv",
+      "bytes": 7517,
+      "sha256": "12dcd1e1a3b620d962234ae4462fac48c3d8f5d0452182ca0cfdb543229ac325",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-115.csv",
+      "bytes": 7495,
+      "sha256": "83f07d764e664ed2d71c1c7827f6c403ddf41590f943545a65809a53292d4c25",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-116.csv",
+      "bytes": 7391,
+      "sha256": "ee76d20288afd261a52022ab0b815b9a6f84af46d2f8a015a1be76f7a9f873a9",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-117.csv",
+      "bytes": 6933,
+      "sha256": "1753113b84e77e514104f7442be3075f2d5ebf838ba807a5724a292c2dc56677",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-118.csv",
+      "bytes": 7398,
+      "sha256": "541df58d292a8345bebbaa40ada4d3d832a161ed66e81b6da0e5d8203136c1a8",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-119.csv",
+      "bytes": 6347,
+      "sha256": "517e7394e16479b55c6236321af2cc3de49461e47e9189473bd002d059b256b3",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-120.csv",
+      "bytes": 7366,
+      "sha256": "fc08a0334f8b83f5b1e4eefe7b9872e0575e6d889c6f1bf48ff1212229f62b78",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-121.csv",
+      "bytes": 7589,
+      "sha256": "c3310ab4fa2653ff1d81ad4de771adbedd5c599152f636a5bd84cb78061e41a5",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-122.csv",
+      "bytes": 7427,
+      "sha256": "67fb87a21d34d0ebf8bd28eb3f1b0574153e58af1549f0429769602373b1029d",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-123.csv",
+      "bytes": 7463,
+      "sha256": "1d5fa2b3629fbd131a6caf6ab91e9f422690e36015cf69be74f4ee8e28541b3b",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-124.csv",
+      "bytes": 7408,
+      "sha256": "ece814a6d1c799e0935184520479f5eb9615d858917b4f3623c62fef77c2a51b",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-125.csv",
+      "bytes": 8034,
+      "sha256": "7e16003a20e9e66f2917186ffe939d663709d9c55f8bb9b58d3dc51178ae5056",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-126.csv",
+      "bytes": 7378,
+      "sha256": "a8ed9d56df393acb3b4ab79e63c62ab4f1bcc930c087193fad68ba992e0c4034",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-127.csv",
+      "bytes": 7282,
+      "sha256": "c7d628b0329e03402bf2bdd5eb5a75afed598289e55f244f4e2a74b6b26f0339",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-128.csv",
+      "bytes": 7384,
+      "sha256": "9f4aa4ac176761798bdbe05442361765155401e01bac55d9ba62adcf84e44c4d",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-129.csv",
+      "bytes": 7479,
+      "sha256": "8d72bf03a3a30737f2a1363d731268112d57e010fc793ec55fc1e063801549df",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-130.csv",
+      "bytes": 7469,
+      "sha256": "0d286e7eaa2f26110a8147fa37eb60d11ecc71fe308968973d4d99b547e9de84",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-131.csv",
+      "bytes": 7358,
+      "sha256": "68f9760748e63e0fe7dc29611fd9f66c8fc9616c18f2dca1c3860d1d345a0ede",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-132.csv",
+      "bytes": 7412,
+      "sha256": "5778cfca741e9f829dee9e80acf45f6ad73fa1d9cd4f52d5a68d52f6202f4e8e",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-133.csv",
+      "bytes": 7340,
+      "sha256": "b7d329ce72c1e407c151dfd45942c0c134c6b04156b1e02699e11601bd3dfdba",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-134.csv",
+      "bytes": 7431,
+      "sha256": "c237ef5cf5ace117cca35b4c954630ad716caa66565481f4714a54b01edb7d91",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-135.csv",
+      "bytes": 7491,
+      "sha256": "e6b7a43aec8279ce504c3fd1889fa15efdaf7a9b3cdaf3421d13e9facec3af99",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-136.csv",
+      "bytes": 7479,
+      "sha256": "8c3bbb4f52179524aae9c07ca92ebaa48b078e7b6fac55b39a85630b15c51238",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-137.csv",
+      "bytes": 7404,
+      "sha256": "35dfc25ff04988c615fb028fdd8a43102c1b9fd9a39d990b075c90d9e56f0955",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-138.csv",
+      "bytes": 7420,
+      "sha256": "d68791a70ada577d19baf7a041549dc68ef885313df86e54b2103f1edee73109",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-139.csv",
+      "bytes": 7375,
+      "sha256": "b07eab748b547c20da973bf8c8340e1c778b31d1fd54578cb15fc3759b81dc39",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-140.csv",
+      "bytes": 7411,
+      "sha256": "8039619ea9327b25067b55c8c0284179dffad8957612687aab7dd76033373ad8",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-141.csv",
+      "bytes": 7246,
+      "sha256": "14e2383b470875df4411fb2b2dafa4ab9d5cad6ca47ff2af9a3f64e9072d3cd6",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-142.csv",
+      "bytes": 7467,
+      "sha256": "e7d50395cba75f2ce8888e738f026c0777926ba9c0dd19deb2f87642645d110e",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-143.csv",
+      "bytes": 8018,
+      "sha256": "a6a030ec946fb8a3ab71b71a1b9c748e411af7fa11714887316570f676956c13",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-144.csv",
+      "bytes": 7404,
+      "sha256": "3158e7db541a590ad2dbd48d728469b402e64d40ad41773fdb9cbe0eebdceba5",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-145.csv",
+      "bytes": 7525,
+      "sha256": "7cf2a308e6c5cc4ec446de5dfb74019e30984ca5209952295012d98f231187f2",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-146.csv",
+      "bytes": 7383,
+      "sha256": "f2e85624dc92d19caa1df9e6629a7bce2fd63ec40302a9183e96c71b33074b31",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-147.csv",
+      "bytes": 7456,
+      "sha256": "38570883c8ffe3f5a5d1c413b25fd8cf42172ab51feb6affca33987b908783fe",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-148.csv",
+      "bytes": 6922,
+      "sha256": "cbc628a741fbf01d354f2470567efb30151416e9902daf5b98b0d4a40f022ca1",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-149.csv",
+      "bytes": 7401,
+      "sha256": "3255e064087e7b97e7d81a9afac2341aa5f1992bf40320693b6ac50776b45d99",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-150.csv",
+      "bytes": 7436,
+      "sha256": "34bf4e0f3f16eaf004b00fb99500d7cff6ffe3e7149d4c308e2e09914df2e3a7",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-151.csv",
+      "bytes": 7226,
+      "sha256": "e576bbba99cfa38e57e1cd337c423a98409e7cd1af826ef3644377df9d6e3026",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-152.csv",
+      "bytes": 7471,
+      "sha256": "ff86ac86dea9ef9903f79cbcb857a1fa4fdcb8051e324545c1d65d31430840ba",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-153.csv",
+      "bytes": 7433,
+      "sha256": "82a77ecdfa320a8c5be086d2ad0d4caf5bc7b2db5eee93c4794ef4653506de6c",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-154.csv",
+      "bytes": 7438,
+      "sha256": "ce32c241a164192f1b5a2a8469cf1516c813fe4e3c7fc7ba7581fa6b8f814dc4",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-155.csv",
+      "bytes": 7563,
+      "sha256": "7ddeee96b5655bc30757c6241cc349c27b4bf959d92488375ed9826032ccee51",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-156.csv",
+      "bytes": 7470,
+      "sha256": "4fcb7f6c53845ad84859273a83209b8b6b9f2c52156f6406e497b64b7edfd6a9",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-157.csv",
+      "bytes": 7447,
+      "sha256": "448b7ba00b1f2c3c434c426919b72b85a7f97c3725eb137c1f635004a0782fc9",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-158.csv",
+      "bytes": 7497,
+      "sha256": "23f256baffb1bf7cb95cec5684c07166e8e357d37f4b6c28e0a604da85b9cc38",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-159.csv",
+      "bytes": 7423,
+      "sha256": "7b4692fd399fa1dcecf5e2b2981886b55329a350cd6e190dbf971aea73109284",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-160.csv",
+      "bytes": 6938,
+      "sha256": "b662c8c92b10f2c4cda2e9db80a991c2e6c6fa15b87f89854acf92af2b706efe",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-161.csv",
+      "bytes": 6941,
+      "sha256": "646a97cd62034f2804039eb7b8698408f434fa6fb28f0fd64b9c0c71eceaf926",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-162.csv",
+      "bytes": 7448,
+      "sha256": "304abeacae10cfeacc10350f7358b8cb0ac48c09de6659f9e45ad3b5a1cf5f2b",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-163.csv",
+      "bytes": 7424,
+      "sha256": "8511cde189ed124232c3cdf58f6024d915f7455b40f9ddb02d13ff3137ba2af7",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-164.csv",
+      "bytes": 7439,
+      "sha256": "e0a23717cb6551bc0bb2c6bbd679e4ed82833e9d8c5012916bdbb895884ff287",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-165.csv",
+      "bytes": 7474,
+      "sha256": "3b2264d4efe64b7ff33ca361f26aaf300ba8af6dbe40c1170d65a2f2945a58a2",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-166.csv",
+      "bytes": 7549,
+      "sha256": "61dc5edcd56821ac6af1e5873423fd59642766a78165a163737842afbcb27d76",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-167.csv",
+      "bytes": 7493,
+      "sha256": "d1ef5b20fd0a51b5161de3af33ad973e93cfcb927fbc2e8a305b5904c1310607",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-168.csv",
+      "bytes": 7583,
+      "sha256": "20015dacfde1b18515fa05a1da2d64c794920abb37887cf85228370da1597da1",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-169.csv",
+      "bytes": 6935,
+      "sha256": "06c7794bde193ff44904176e24bdd2a413125f24644a21ea5a92010cb11d36d5",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-170.csv",
+      "bytes": 7435,
+      "sha256": "1bbbf3970b32f8d3f2a408211ec45924ced53782d4c36fd5c63034e2c1bd9ad4",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-171.csv",
+      "bytes": 7503,
+      "sha256": "e7510011d9b535f3739870aa2e70aaa89bb74f0bddf64d25255db7841e7fba71",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-172.csv",
+      "bytes": 7470,
+      "sha256": "029ce853d47dcb9858bbdef41440609d8ea3e066fdcfa6cee88511fff83a6deb",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-173.csv",
+      "bytes": 7451,
+      "sha256": "491a0fec8e47c4caaae8399bafeecda673ced0c0ed05a2e94868acbfb782217f",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-174.csv",
+      "bytes": 7497,
+      "sha256": "51834a8ac024f50ac94809920de4c8afe9a9c9290c37b0c715c5cc9bc5e71ef7",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-175.csv",
+      "bytes": 7545,
+      "sha256": "783dcf20e7fe7bfae7d8284b3592db94360a28278548e024e94924ebf52cf082",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "private_assay_input/input-176.csv",
+      "bytes": 7445,
+      "sha256": "8851ceeeb67f691715ec5779d22d2455f110d7c17fbd303c04c003168c763f99",
+      "kind": "raw assay data",
+      "private_path": true
+    },
+    {
+      "path": "data_derived/donor_effects_censored_Penn_glucagon.tsv",
+      "bytes": 47841,
+      "sha256": "a344ba5b965fec05453bb8913364a94693a400c2de074e91c05b717760c45d69",
+      "kind": "frozen processed input"
+    },
+    {
+      "path": "data_derived/donor_effects_censored_Penn_insulin.tsv",
+      "bytes": 56304,
+      "sha256": "486f1e2b7b750262559655de6d8595f9dc14a579f2a10fccf6360596964272bf",
+      "kind": "frozen processed input"
+    },
+    {
+      "path": "data_derived/donor_effects_censored_Vanderbilt_glucagon.tsv",
+      "bytes": 33875,
+      "sha256": "abfe471658e9bdbbf9dc9b9693b19b2185c60114e60a1a6cc140f04efcf36b55",
+      "kind": "frozen processed input"
+    },
+    {
+      "path": "data_derived/donor_phenotypes.tsv",
+      "bytes": 160654,
+      "sha256": "6e3b2201439b1a49c03e97dc958ba1f7c1c4d288486e32435a2963036e0d079f",
+      "kind": "frozen processed input"
+    },
+    {
+      "path": "data_derived/donors.tsv",
+      "bytes": 41565,
+      "sha256": "d5187b30390d56afb790ffd4c8653404d39fc04d2686435a47256f7fba49ab5c",
+      "kind": "frozen processed input"
+    },
+    {
+      "path": "data_derived/perifusion_runs.tsv",
+      "bytes": 29588,
+      "sha256": "f3df19a3b63461b42a7756113cb3e6530891460f5b2c5c13190b2869354efb70",
+      "kind": "frozen processed input"
+    },
+    {
+      "path": "data_external/incoming/MOESM4.zip",
+      "bytes": 9313822,
+      "sha256": "6fe7563837a6ebf75823d9c768173ab91f1c14fa34b6494fdb0b7d95557628ad",
+      "kind": "locally acquired external data"
+    },
+    {
+      "path": "data_external/incoming/iidp_donor_covariates.tsv",
+      "bytes": 11860,
+      "sha256": "5628ea92302ba440df513aa9e45de360d47cfd4660a360b0f379c58e7cf228bf",
+      "kind": "locally acquired external data"
+    },
+    {
+      "path": "data_external/incoming/pankbase_donors_filtered.csv",
+      "bytes": 1251653,
+      "sha256": "599cc2cbf1f91faeb702e5528300eeb5bf3726c478dfc3d1e2dbe779e1e72b8c",
+      "kind": "locally acquired external data"
+    },
+    {
+      "path": "data_external/pankbase/hpap_alpha_expression.tsv",
+      "bytes": 36288,
+      "sha256": "1136bbdd80dec4a07a35069f0b739fb3bca4e350021a6b6aa2f5319a9180cfe2",
+      "kind": "locally acquired external data"
+    },
+    {
+      "path": "data_external/pankbase/iidp_traits.tsv",
+      "bytes": 230680,
+      "sha256": "75a939634cff19ced6ff6fc4117bd7330c6f0703a21922b0ab500aa6a82a9ef1",
+      "kind": "locally acquired external data"
+    },
+    {
+      "path": "results/tables/extension/calcium_features.tsv",
+      "bytes": 8795,
+      "sha256": "ae63fc1465745bb2a467c5302e9f733e2dd3c9bc886081bff3e764bad5cadc89",
+      "kind": "frozen processed input"
+    },
+    {
+      "path": "results/tables/oxygen_features.tsv",
+      "bytes": 36712,
+      "sha256": "b5ec151b4797e38fb50965e5430a27ff0d33fec4bd482449865ce2e26573ea15",
+      "kind": "frozen processed input"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "alpha_state_donor_qc.tsv",
+      "bytes": 15639,
+      "sha256": "1358406875bd6d7cb73a6c6c602fe1c404e854c636cdb28bdca7b24860f2daab",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "alpha_state_gene_summaries.tsv",
+      "bytes": 103076,
+      "sha256": "73794342e15143cba3aa2d94def602ba70b6a8df141fee053d51ff06416cc42d",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "archived_null_pankbase_axes.tsv",
+      "bytes": 637,
+      "sha256": "85e332d71caaf84e0c2766acafd5f3dbb3477e959d179afef26fd01ed8a1088e",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "archived_null_real_axes.tsv",
+      "bytes": 74,
+      "sha256": "ac7477646489834f5ba734745afc317e5052cc02274a9bbf2a780cf6948cc825",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "archived_null_simulations.tsv",
+      "bytes": 18724,
+      "sha256": "7b9b2bfcd5c3465986a23727cbc99b430ca4de017a5e0a6d80fd670f647b9707",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "archived_null_summary.tsv",
+      "bytes": 1098,
+      "sha256": "3fac1bf7367001fc0700556b027c6662a4d37cf342f86a6a6437749d32726c5b",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "benchmark_recomputed.tsv",
+      "bytes": 5143,
+      "sha256": "20e9f1ac941268d83b412612cc5972aa061f09b509a50646acb50827b92aa583",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "bulk_panel_restored_and_standardized.tsv",
+      "bytes": 12295,
+      "sha256": "551244b7127476fcde3c44d588e958071d811a5ba64b72a2fc3475e1db6e1dbf",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "CACNA1C_restored_expression.tsv",
+      "bytes": 1925,
+      "sha256": "8aa0bc072adc9d2e8d3788b71e8bd2ff274443d82e4d96f0903154f21eeaac6c",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "cohort_reconciliation.tsv",
+      "bytes": 563,
+      "sha256": "4008e5a17795df7274f2cb00107c53c1c018501586544a49dcdd8f7a1bc52e4f",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "content_and_severity_models.tsv",
+      "bytes": 13840,
+      "sha256": "f4c4cd46835614a032eeeabcfc6d22673fd476602b839bd44620a5e4277cbbeb",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "cross_topic_multiplicity_sensitivity.tsv",
+      "bytes": 644,
+      "sha256": "a917f9d8b79fc8eac3b02c46b253f01f4843e7b2eff4de90227be29a8346f86e",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "donor_features_and_manifest.tsv",
+      "bytes": 146609,
+      "sha256": "d83918f4680ae0505c2f4d38811cd1b2639629cb31185457b5da8efb2e80bfd8",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "duplicate_trace_sensitivity.tsv",
+      "bytes": 563,
+      "sha256": "654942b9faf02ad07f85d2664c88b25f90662a6174da6e40186d70de6a758c0d",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "evidence_sha256.tsv",
+      "bytes": 27452,
+      "sha256": "172be5d5b3fc9d35d007c6a798781061338a6417e51fc40b9c5559fb66e716e3",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "external_state_associations.tsv",
+      "bytes": 13389,
+      "sha256": "a73cdd0c106534302b915e626894bfcf1066179cbf1f9ec43dc3f47c68b7622c",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "floor_observation_sensitivities.tsv",
+      "bytes": 3784,
+      "sha256": "8e0c7dafc2217019267f4142f97ff2b3ffe44e27232c38d53f47e48f42030df4",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "gene_mapping_audit.tsv",
+      "bytes": 2447,
+      "sha256": "051106247259dfd21e4d136588479c5498951adcf1bd99fb9ba5c5d53268a89e",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "insulin_residual_coupling.tsv",
+      "bytes": 371,
+      "sha256": "17ee44e7364d7dabd20580d2e5fff346352e2a37b73d6d04c4354aa55a7bc7fe",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "molecular_donor_features_annotated_alpha.tsv",
+      "bytes": 57332,
+      "sha256": "5be838b3a7933e2be6851ba7e7acd1dec4ef110642acf3e7966ad15979924922",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "patchseq_selected_counts_and_library.tsv",
+      "bytes": 109898,
+      "sha256": "f5af035bcfdee15741f992a940949cfb347a4ce48422ac52f1e3e9ebf5b0f84a",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "primary_regressions.tsv",
+      "bytes": 1428,
+      "sha256": "3b218e968737bc20a567ded24d574473bb704a9ad60b5d0d1c8aaa02f19b03ec",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "primary_sensitivity_audit.tsv",
+      "bytes": 879,
+      "sha256": "daca8d0e913e7f02348734eadb71486b64a513af94d6fd2fa03e3bfc96b6f7a5",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "timing_models.tsv",
+      "bytes": 5973,
+      "sha256": "e40839d597ee2854d9dbad143f157f7c800923bfcc68125a50b6439a53c39ca0",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "timing_paired_bootstrap.tsv",
+      "bytes": 310,
+      "sha256": "b407f8e6bad28a69fd94c9f515ebdf0353b7949dd3246c0b82768e35c790c9b6",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic1_component_loadings.tsv",
+      "bytes": 380,
+      "sha256": "10960095f8e4e6336f6a8e9066654a2f82c15f7a617335273353dc6cfe6de926",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic1_crosslab_reference_concordance.tsv",
+      "bytes": 428,
+      "sha256": "c444769d2d3124e387160c7035911db3cd23c1edcf3360e2cbc151078c515497",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic1_paired_refitted_component_bootstrap.tsv",
+      "bytes": 637,
+      "sha256": "d37d8f5d4d9b1f37bf7e8f694ba6c92b8e776980eb0abf946967667ee9915fea",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic1_shared_output_models.tsv",
+      "bytes": 1843,
+      "sha256": "b528a4b4fc418ac60afed4e81fea69fab46fa0a142da1e43e9303aa3a8cbab80",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic2_donor_features.tsv",
+      "bytes": 66392,
+      "sha256": "8039efd095ee68592dde00dd72de0e2633e626eaae80054e091057672251b433",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic2_IIDP_reference_feasibility.json",
+      "bytes": 661,
+      "sha256": "9747018c1f39648b54fbe87a5aa59952a6455d4808dd2aacdef43001aae3188c",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic2_raw_workbook_measurement_audit.tsv",
+      "bytes": 26511,
+      "sha256": "fabb6b1646d1236f0b79365c97fdf1d8fa1d424b1ea15a6aadf64ba4c05fc50d",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic2_recovery_bootstrap.tsv",
+      "bytes": 255,
+      "sha256": "c32a89f5c03739056f81c88e12d09637825451344f4614a30e3bd900ef55b2e8",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic2_recovery_models.tsv",
+      "bytes": 5824,
+      "sha256": "fde3683b1c4ee986f6ca0194eb85ecd02b0799a9702e600e6a9425fe50f19af8",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic3_coordination_models.tsv",
+      "bytes": 3177,
+      "sha256": "7deb10b7539420659118368563c69ffedee67517dc718c15f4e4f83070b77df2",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic3_interaction_bootstrap.tsv",
+      "bytes": 335,
+      "sha256": "3c3b5a87bf764406832c1a0cb916b9a6028147675718746c2a6e114b11678130",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic3_matched_hormone_features.tsv",
+      "bytes": 145022,
+      "sha256": "13847e698e67cdcdd5cc396887290ad9fcf4d0dc8ee87ef0c429a1c214ceba07",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic4_external_models.tsv",
+      "bytes": 2248,
+      "sha256": "f7dec7a9bad7df127bae98b334265e1ece50059dfe50a11cb1cda28f50a0e73d",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic4_local_fixed_program_models.tsv",
+      "bytes": 426,
+      "sha256": "b307b182fa2edea1b4c97f232a3474b9b485139586e7d6f68d03ee2f84fd647c",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic4_qc_and_prediction_summary.json",
+      "bytes": 3619,
+      "sha256": "eb550727217dcc5b3ea40864cb23ee96b5cfbbfd4c3ae0f33fcfaf9e37427e48",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic5_actual_method_metadata.json",
+      "bytes": 1598,
+      "sha256": "f6a5b2187452638d59fdeba7f3c4b9b8b79728e1472347938f3a35aa96b83cd5",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic5_actual_method_sensitivity.tsv",
+      "bytes": 1140,
+      "sha256": "24976855103c1e8c04aca0ad4060660c045ea20cd2545536a3a7ad518528b69e",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic5_benchmark_configuration.json",
+      "bytes": 1239,
+      "sha256": "eb6ecf340c86c9b6a9ddc8451b0194758c548c1a92ebcabb213af887a9d220a1",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic5_simulation_draws.tsv",
+      "bytes": 2865524,
+      "sha256": "7a326117d01f971a960f734ff2faaa475753941818bf4c76e8be5adce64bd3e2",
+      "kind": "declared frozen evidence fixture"
+    },
+    {
+      "path": "topic5_simulation_summary.tsv",
+      "bytes": 10267,
+      "sha256": "3267b2acd97033f7978578b176af6224350e30f4b7465e3beaa1a8d01ac713f1",
+      "kind": "declared frozen evidence fixture"
+    }
+  ]
+}

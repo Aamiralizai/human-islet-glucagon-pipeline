@@ -1,0 +1,16 @@
+stratification	stratum	window	n_donors	donors_flagged	n_fractions	fractions_flagged
+diagnosis	T2D	basal	43	13	516	105
+diagnosis	T2D	first3_retained_AA	43	1	129	1
+diagnosis	T2D	AA	43	10	1290	32
+diagnosis	control	basal	69	13	828	118
+diagnosis	control	first3_retained_AA	69	1	207	3
+diagnosis	control	AA	69	3	2070	28
+HbA1c tertile	lower	basal	42	7	504	60
+HbA1c tertile	lower	first3_retained_AA	42	0	126	0
+HbA1c tertile	lower	AA	42	1	1260	3
+HbA1c tertile	middle	basal	32	7	384	67
+HbA1c tertile	middle	first3_retained_AA	32	1	96	3
+HbA1c tertile	middle	AA	32	3	960	28
+HbA1c tertile	upper	basal	38	12	456	96
+HbA1c tertile	upper	first3_retained_AA	38	1	114	1
+HbA1c tertile	upper	AA	38	9	1140	29

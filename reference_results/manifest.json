@@ -1,0 +1,723 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-24T07:49:40.920531+00:00",
+  "source_version": "Submission_revision_r4_2026-11-24/release",
+  "scope": "Curated aggregate research results only. These are reference outputs, not inputs, donor-level data, independent validation or a complete raw-to-release archive.",
+  "file_count": 34,
+  "file_types": [
+    "TSV"
+  ],
+  "excluded": "All donor/run/cell-row data, donor whitelists/influence/eligibility tables, imputation-level donor values, molecular donor matrices, source/processed inputs, pickles, manuscript/reference-manager files and figures with donor points or individual donor traces.",
+  "files": [
+    {
+      "path": "retained_analyses/tables/T01_primary_characteristics.tsv",
+      "source_release_path": "retained_analyses/tables/T01_primary_characteristics.tsv",
+      "bytes": 1271,
+      "sha256": "4a760665c8573162387e59424d01e19f1383629d5396c1dd37dbb53f639f6145",
+      "rows": 18,
+      "columns": [
+        "sample",
+        "variable",
+        "n",
+        "mean",
+        "SD",
+        "median",
+        "min",
+        "max"
+      ],
+      "scope": "Aggregate model estimates, subgroup characteristics, censor counts, modality overlap counts or prediction performance; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/T02_primary_and_matched_sensitivities.tsv",
+      "source_release_path": "retained_analyses/tables/T02_primary_and_matched_sensitivities.tsv",
+      "bytes": 7497,
+      "sha256": "f45d84f02b9af1788a89bea55a8fdd2793d4c46ca79cf94be07223a25b3e3d7b",
+      "rows": 44,
+      "columns": [
+        "analysis",
+        "outcome",
+        "term",
+        "n",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "r2",
+        "status"
+      ],
+      "scope": "Aggregate model estimates, subgroup characteristics, censor counts, modality overlap counts or prediction performance; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/T02_recorded_year_only.tsv",
+      "source_release_path": "retained_analyses/tables/T02_recorded_year_only.tsv",
+      "bytes": 425,
+      "sha256": "6bf3e21d5c012cf48c17b06c953c3be678fce680c4e057a5ef4d6ff2e44ab3e5",
+      "rows": 2,
+      "columns": [
+        "analysis",
+        "outcome",
+        "term",
+        "n",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "r2",
+        "status"
+      ],
+      "scope": "Aggregate model estimates, subgroup characteristics, censor counts, modality overlap counts or prediction performance; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/T03_censor_prevalence.tsv",
+      "source_release_path": "retained_analyses/tables/T03_censor_prevalence.tsv",
+      "bytes": 686,
+      "sha256": "de6f41fd9930d5b341d226e5701df327fbfd51abc0da9804eec726e528f57971",
+      "rows": 15,
+      "columns": [
+        "stratification",
+        "stratum",
+        "window",
+        "n_donors",
+        "donors_flagged",
+        "n_fractions",
+        "fractions_flagged"
+      ],
+      "scope": "Aggregate model estimates, subgroup characteristics, censor counts, modality overlap counts or prediction performance; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/T03_offset_baseline_floor_sensitivities.tsv",
+      "source_release_path": "retained_analyses/tables/T03_offset_baseline_floor_sensitivities.tsv",
+      "bytes": 3195,
+      "sha256": "7ee34bd509734c9c73d3b5a9711e19ee7c2427f424f834ad5282ad97af4abb03",
+      "rows": 16,
+      "columns": [
+        "offset",
+        "baseline",
+        "analysis",
+        "outcome",
+        "term",
+        "n",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "r2",
+        "status",
+        "floor_rule",
+        "flag_multiplier"
+      ],
+      "scope": "Aggregate model estimates, subgroup characteristics, censor counts, modality overlap counts or prediction performance; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/T04_censoring_MI_seed_stability.tsv",
+      "source_release_path": "retained_analyses/tables/T04_censoring_MI_seed_stability.tsv",
+      "bytes": 2224,
+      "sha256": "e1b7a69a74fb69fb50b1d69b68cf81fd1a8b7a73ee7f7c32cd1ff741c2571cef",
+      "rows": 12,
+      "columns": [
+        "seed",
+        "iterations",
+        "imputations",
+        "sample",
+        "target",
+        "n",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "FMI",
+        "df"
+      ],
+      "scope": "Aggregate model estimates, subgroup characteristics, censor counts, modality overlap counts or prediction performance; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/T04_positive_log_sensitivity.tsv",
+      "source_release_path": "retained_analyses/tables/T04_positive_log_sensitivity.tsv",
+      "bytes": 747,
+      "sha256": "f6dcb5894595efb88a9d8cd9df665106705653d60b69cc1511a454113f7a5c31",
+      "rows": 4,
+      "columns": [
+        "sample",
+        "target",
+        "transform",
+        "n",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "FMI",
+        "imputations"
+      ],
+      "scope": "Aggregate model estimates, subgroup characteristics, censor counts, modality overlap counts or prediction performance; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/T05_modality_donor_overlap.tsv",
+      "source_release_path": "retained_analyses/tables/T05_modality_donor_overlap.tsv",
+      "bytes": 1395,
+      "sha256": "1344a67073b7e70d302e2a44230f86892e1e3c76349d186ad009fdf25285f1de",
+      "rows": 49,
+      "columns": [
+        "modality1",
+        "modality2",
+        "n_shared"
+      ],
+      "scope": "Aggregate model estimates, subgroup characteristics, censor counts, modality overlap counts or prediction performance; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/T06_separate_protocol_estimates.tsv",
+      "source_release_path": "retained_analyses/tables/T06_separate_protocol_estimates.tsv",
+      "bytes": 1960,
+      "sha256": "be6d21192c43eb0a43cb370a5d962e88102acdf728b60b8286aa38612c05075a",
+      "rows": 8,
+      "columns": [
+        "protocol",
+        "analysis",
+        "outcome",
+        "term",
+        "n",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "r2",
+        "status",
+        "q_BH_protocol"
+      ],
+      "scope": "Aggregate model estimates, subgroup characteristics, censor counts, modality overlap counts or prediction performance; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/T07_sorted_alpha_expression_corrected.tsv",
+      "source_release_path": "retained_analyses/tables/T07_sorted_alpha_expression_corrected.tsv",
+      "bytes": 23427,
+      "sha256": "3fe6e882ff2299281f38079586c6c4e190b0d42310726f95e34df3a8dc71452e",
+      "rows": 108,
+      "columns": [
+        "phenotype",
+        "gene",
+        "analysis",
+        "outcome",
+        "term",
+        "n",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "r2",
+        "status",
+        "q_BH"
+      ],
+      "scope": "Aggregate model estimates, subgroup characteristics, censor counts, modality overlap counts or prediction performance; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/T08_whole_islet_modalities_AA.tsv",
+      "source_release_path": "retained_analyses/tables/T08_whole_islet_modalities_AA.tsv",
+      "bytes": 2548,
+      "sha256": "4a515a7660032661d4f601da52f63d13a9f83285e3f4b836c1ae8ffd2054a879",
+      "rows": 11,
+      "columns": [
+        "modality",
+        "feature",
+        "analysis",
+        "outcome",
+        "term",
+        "n",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "r2",
+        "status",
+        "q_BH"
+      ],
+      "scope": "Aggregate model estimates, subgroup characteristics, censor counts, modality overlap counts or prediction performance; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/T09_hormone_floor_sensitivity.tsv",
+      "source_release_path": "retained_analyses/tables/T09_hormone_floor_sensitivity.tsv",
+      "bytes": 627,
+      "sha256": "45ba4ca36a65d482e84cfb1dda02c49fab0b9fb63d7f07bcad7027d470e96104",
+      "rows": 3,
+      "columns": [
+        "flag_multiplier",
+        "analysis",
+        "outcome",
+        "term",
+        "n",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "r2",
+        "status"
+      ],
+      "scope": "Aggregate model estimates, subgroup characteristics, censor counts, modality overlap counts or prediction performance; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/T09_matched_hormone_models.tsv",
+      "source_release_path": "retained_analyses/tables/T09_matched_hormone_models.tsv",
+      "bytes": 4735,
+      "sha256": "c54da41d55a998c24ff1f7da928faf87089414ad2506579619b2513aef0dc295",
+      "rows": 24,
+      "columns": [
+        "hormone_endpoint",
+        "sample",
+        "analysis",
+        "outcome",
+        "term",
+        "n",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "r2",
+        "status"
+      ],
+      "scope": "Aggregate model estimates, subgroup characteristics, censor counts, modality overlap counts or prediction performance; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/T09_quality_interactions.tsv",
+      "source_release_path": "retained_analyses/tables/T09_quality_interactions.tsv",
+      "bytes": 1511,
+      "sha256": "b21937617300cf0890ae8ec9ddaf8e1b59e68ede88b1cf3718074a23750bc578",
+      "rows": 6,
+      "columns": [
+        "hormone_endpoint",
+        "quality",
+        "analysis",
+        "outcome",
+        "term",
+        "n",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "r2",
+        "status",
+        "q_BH"
+      ],
+      "scope": "Aggregate model estimates, subgroup characteristics, censor counts, modality overlap counts or prediction performance; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/T10_paired_method_associations.tsv",
+      "source_release_path": "retained_analyses/tables/T10_paired_method_associations.tsv",
+      "bytes": 2221,
+      "sha256": "c5038966130131bc5da16f32d61a03dc8c9f55518b7d7f18bf7b77b186a91a22",
+      "rows": 7,
+      "columns": [
+        "measure",
+        "analysis",
+        "outcome",
+        "term",
+        "n",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "r2",
+        "status",
+        "delta_abs_vs_model",
+        "paired_ci_low",
+        "paired_ci_high",
+        "paired_p",
+        "q_association",
+        "q_comparison"
+      ],
+      "scope": "Aggregate model estimates, subgroup characteristics, censor counts, modality overlap counts or prediction performance; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/T11_corrected_prediction.tsv",
+      "source_release_path": "retained_analyses/tables/T11_corrected_prediction.tsv",
+      "bytes": 1445,
+      "sha256": "0bdae81f07e2eb3c88973d31efac733114f208f43ca5f59e94e7be2439cfd5f0",
+      "rows": 6,
+      "columns": [
+        "model",
+        "n",
+        "repeats",
+        "folds",
+        "MSE",
+        "RMSE",
+        "R2",
+        "delta_MSE",
+        "delta_MSE_ci_low",
+        "delta_MSE_ci_high",
+        "delta_R2",
+        "delta_R2_ci_low",
+        "delta_R2_ci_high",
+        "bootstrap_refits",
+        "bootstrap_CV_repeats"
+      ],
+      "scope": "Aggregate model estimates, subgroup characteristics, censor counts, modality overlap counts or prediction performance; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/clinical_fraction_effect_curve.tsv",
+      "source_release_path": "retained_analyses/tables/clinical_fraction_effect_curve.tsv",
+      "bytes": 3307,
+      "sha256": "714b089a23e21923f6a3bf768fe0d2ca0ba813fd8e8c865963b50a2be0dcb353",
+      "rows": 30,
+      "columns": [
+        "fraction",
+        "beta",
+        "point_low",
+        "point_high",
+        "simultaneous_low",
+        "simultaneous_high"
+      ],
+      "scope": "Aggregate fraction-specific, simulation, flag-association or paired-bootstrap summary; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/construction_null_summary.tsv",
+      "source_release_path": "retained_analyses/tables/construction_null_summary.tsv",
+      "bytes": 564,
+      "sha256": "20d575e0c9c6d6545597fc023cec90bee1e559babf3b81973cbdc0fa832ac9be",
+      "rows": 4,
+      "columns": [
+        "scenario",
+        "reps",
+        "congruence_axis1",
+        "congruence_axis2",
+        "axes_min",
+        "axes_max",
+        "recovered_SD",
+        "true_SD",
+        "optimizer_failures"
+      ],
+      "scope": "Aggregate fraction-specific, simulation, flag-association or paired-bootstrap summary; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/censor_anyflag_HbA1c_associations.tsv",
+      "source_release_path": "retained_analyses/tables/censor_anyflag_HbA1c_associations.tsv",
+      "bytes": 450,
+      "sha256": "4706e3d91c491e8f0c00574daacfd3151559c291d9bc6d29a5d57ae1a8f4eaa9",
+      "rows": 3,
+      "columns": [
+        "window",
+        "n",
+        "events",
+        "OR_per10",
+        "ci_low",
+        "ci_high",
+        "p",
+        "status"
+      ],
+      "scope": "Aggregate fraction-specific, simulation, flag-association or paired-bootstrap summary; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/censor_anyflag_linear_probability.tsv",
+      "source_release_path": "retained_analyses/tables/censor_anyflag_linear_probability.tsv",
+      "bytes": 669,
+      "sha256": "5b1ef96dff86cf03f31a27904d692ade071131b964f05ae258bdf188857e8e00",
+      "rows": 3,
+      "columns": [
+        "window",
+        "n_events",
+        "analysis",
+        "outcome",
+        "term",
+        "n",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "r2",
+        "status"
+      ],
+      "scope": "Aggregate fraction-specific, simulation, flag-association or paired-bootstrap summary; no donor rows."
+    },
+    {
+      "path": "retained_analyses/tables/censor_full_vs_clean_paired_bootstrap.tsv",
+      "source_release_path": "retained_analyses/tables/censor_full_vs_clean_paired_bootstrap.tsv",
+      "bytes": 324,
+      "sha256": "ac98a59ea5842379bc6722690d6a54f79bd525f86b63f131eeb0ff4e1cacc296",
+      "rows": 1,
+      "columns": [
+        "n_full",
+        "n_clean",
+        "full_beta",
+        "clean_beta",
+        "difference_clean_minus_full",
+        "bootstrap_valid",
+        "ci_low",
+        "ci_high",
+        "interpretation"
+      ],
+      "scope": "Aggregate fraction-specific, simulation, flag-association or paired-bootstrap summary; no donor rows."
+    },
+    {
+      "path": "analysis/humanislets/cohort_flow.tsv",
+      "source_release_path": "analysis/humanislets/cohort_flow.tsv",
+      "bytes": 256,
+      "sha256": "2740f8fdd1269383088fffc4c2c1feaf884a3d848e1bfa4cff1d3f7a038b8046",
+      "rows": 8,
+      "columns": [
+        "stage",
+        "rows",
+        "unique_donors"
+      ],
+      "scope": "Aggregate external HumanIslets cohort counts, subgroup characteristics or model estimates; no donor rows."
+    },
+    {
+      "path": "analysis/humanislets/primary_and_sensitivity_models.tsv",
+      "source_release_path": "analysis/humanislets/primary_and_sensitivity_models.tsv",
+      "bytes": 906,
+      "sha256": "976b201017ad99cf3fbf54010495af20b2e7c642dd13c4a1a7ba785a54ab931c",
+      "rows": 3,
+      "columns": [
+        "analysis",
+        "term",
+        "n_rows",
+        "n_donors",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "units",
+        "beta_outcome_SD",
+        "ci_low_outcome_SD",
+        "ci_high_outcome_SD",
+        "r_squared",
+        "reference",
+        "inference_df",
+        "covariance"
+      ],
+      "scope": "Aggregate external HumanIslets cohort counts, subgroup characteristics or model estimates; no donor rows."
+    },
+    {
+      "path": "analysis/humanislets/primary_characteristics.tsv",
+      "source_release_path": "analysis/humanislets/primary_characteristics.tsv",
+      "bytes": 1035,
+      "sha256": "8f82f0ca3e2fc8aec4c3647045828de8c565c955d2ac32ce493d94acc50622d5",
+      "rows": 12,
+      "columns": [
+        "group",
+        "variable",
+        "n",
+        "mean",
+        "sd",
+        "median",
+        "minimum",
+        "maximum"
+      ],
+      "scope": "Aggregate external HumanIslets cohort counts, subgroup characteristics or model estimates; no donor rows."
+    },
+    {
+      "path": "analysis/humanislets/secondary_models.tsv",
+      "source_release_path": "analysis/humanislets/secondary_models.tsv",
+      "bytes": 1369,
+      "sha256": "6a5e59e586b8a4692af338bd90376e3593d9298243c65bab6e0391908aae4d70",
+      "rows": 4,
+      "columns": [
+        "analysis",
+        "term",
+        "n_rows",
+        "n_donors",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "units",
+        "beta_outcome_SD",
+        "ci_low_outcome_SD",
+        "ci_high_outcome_SD",
+        "r_squared",
+        "reference",
+        "inference_df",
+        "covariance",
+        "test_id",
+        "q_BH_fixed_four"
+      ],
+      "scope": "Aggregate external HumanIslets cohort counts, subgroup characteristics or model estimates; no donor rows."
+    },
+    {
+      "path": "analysis/humanislets/matched_cell_type_slopes.tsv",
+      "source_release_path": "analysis/humanislets/matched_cell_type_slopes.tsv",
+      "bytes": 697,
+      "sha256": "c78b97c289909bcfb810b2361bd9b8a18a1f5149265c8f31a4b540dcb8087456",
+      "rows": 2,
+      "columns": [
+        "analysis",
+        "term",
+        "n_rows",
+        "n_donors",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "units",
+        "beta_outcome_SD",
+        "ci_low_outcome_SD",
+        "ci_high_outcome_SD",
+        "r_squared",
+        "reference",
+        "inference_df",
+        "covariance"
+      ],
+      "scope": "Aggregate external HumanIslets cohort counts, subgroup characteristics or model estimates; no donor rows."
+    },
+    {
+      "path": "analysis/humanislets/primary_model_terms.tsv",
+      "source_release_path": "analysis/humanislets/primary_model_terms.tsv",
+      "bytes": 564,
+      "sha256": "f44a43b3f790e005772cc9bb352b3a49b6631c17af963bd295a16cbdeecca31f",
+      "rows": 5,
+      "columns": [
+        "term",
+        "beta",
+        "HC3_SE",
+        "p",
+        "ci_low",
+        "ci_high"
+      ],
+      "scope": "Aggregate external HumanIslets cohort counts, subgroup characteristics or model estimates; no donor rows."
+    },
+    {
+      "path": "audit/S15_protocol_metadata_sensitivity.tsv",
+      "source_release_path": "audit/S15_protocol_metadata_sensitivity.tsv",
+      "bytes": 2062,
+      "sha256": "c33ce77ce1d44043ab36b4ade554de24f940883b5668c6dc2e932f623ebd0c37",
+      "rows": 18,
+      "columns": [
+        "analysis",
+        "sample",
+        "n",
+        "n_T2D",
+        "beta",
+        "ci_low",
+        "ci_high",
+        "p"
+      ],
+      "scope": "Aggregate protocol, metadata, eligibility/duplicate or window sensitivity estimates/counts; no donor rows."
+    },
+    {
+      "path": "audit/S16_cohort_duplicate_sensitivity.tsv",
+      "source_release_path": "audit/S16_cohort_duplicate_sensitivity.tsv",
+      "bytes": 1041,
+      "sha256": "b30d601a0ba5db2d978d83a9541da7bb02ecaf976c7f0542362a545852adc5d2",
+      "rows": 8,
+      "columns": [
+        "analysis",
+        "sample",
+        "n",
+        "n_T2D",
+        "beta",
+        "ci_low",
+        "ci_high",
+        "p"
+      ],
+      "scope": "Aggregate protocol, metadata, eligibility/duplicate or window sensitivity estimates/counts; no donor rows."
+    },
+    {
+      "path": "audit/metadata_reconciliation_counts.tsv",
+      "source_release_path": "audit/metadata_reconciliation_counts.tsv",
+      "bytes": 150,
+      "sha256": "00ff038eb67721a5aea418563c6b151ba2efa144135b6926a01d284403893950",
+      "rows": 5,
+      "columns": [
+        "variable",
+        "compared",
+        "matching",
+        "different",
+        "unavailable"
+      ],
+      "scope": "Aggregate protocol, metadata, eligibility/duplicate or window sensitivity estimates/counts; no donor rows."
+    },
+    {
+      "path": "audit/metadata_sensitivity_models.tsv",
+      "source_release_path": "audit/metadata_sensitivity_models.tsv",
+      "bytes": 1287,
+      "sha256": "65e0fe2394fe1a1fccec033a117bad327e6a50ca16674c59126ab531cb4d1887",
+      "rows": 8,
+      "columns": [
+        "analysis",
+        "sample",
+        "scale",
+        "n",
+        "n_T2D",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p"
+      ],
+      "scope": "Aggregate protocol, metadata, eligibility/duplicate or window sensitivity estimates/counts; no donor rows."
+    },
+    {
+      "path": "audit/cohort_and_duplicate_sensitivity_models.tsv",
+      "source_release_path": "audit/cohort_and_duplicate_sensitivity_models.tsv",
+      "bytes": 2474,
+      "sha256": "8c04d9f641adb666bd97e20a82b6bcc0da2f2747df900725b47ac3b2c971d9c8",
+      "rows": 16,
+      "columns": [
+        "analysis",
+        "sample",
+        "scale",
+        "n",
+        "n_T2D",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p"
+      ],
+      "scope": "Aggregate protocol, metadata, eligibility/duplicate or window sensitivity estimates/counts; no donor rows."
+    },
+    {
+      "path": "audit/window_sensitivity_models.tsv",
+      "source_release_path": "audit/window_sensitivity_models.tsv",
+      "bytes": 3057,
+      "sha256": "50486292967e5eba9d0277f80b89e1453df96d1455822828a22dc2cf0b691b23",
+      "rows": 20,
+      "columns": [
+        "analysis",
+        "sample",
+        "scale",
+        "n",
+        "n_T2D",
+        "beta",
+        "se",
+        "ci_low",
+        "ci_high",
+        "p",
+        "basal_fractions",
+        "AA_fractions",
+        "primary_convention"
+      ],
+      "scope": "Aggregate protocol, metadata, eligibility/duplicate or window sensitivity estimates/counts; no donor rows."
+    },
+    {
+      "path": "audit/supplement_log_sensitivity_summary.tsv",
+      "source_release_path": "audit/supplement_log_sensitivity_summary.tsv",
+      "bytes": 3057,
+      "sha256": "2e1f6ce12b5bc1b769d230c20fba804586adb0807e040b50580361ebb4466046",
+      "rows": 26,
+      "columns": [
+        "analysis",
+        "sample",
+        "n",
+        "n_T2D",
+        "beta",
+        "ci_low",
+        "ci_high",
+        "p"
+      ],
+      "scope": "Aggregate protocol, metadata, eligibility/duplicate or window sensitivity estimates/counts; no donor rows."
+    }
+  ],
+  "text_line_endings": "LF; checksums describe the public normalized files."
+}

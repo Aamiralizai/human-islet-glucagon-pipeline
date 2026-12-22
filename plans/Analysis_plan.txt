@@ -1,0 +1,64 @@
+HumanIslets external functional analysis plan
+Locked before fitting or viewing any outcome association
+Project date 24 November 2026 Asia Shanghai
+
+Purpose
+Test whether donor HbA1c is associated with alpha cell depolarization evoked
+exocytosis in the archived production HumanIslets v1 download. This is related
+external functional evidence. It is not amino acid stimulated glucagon secretion
+or a direct replication of the manuscript AA challenge.
+
+Inputs and eligibility
+Use unchanged table_donor.csv and table_ephys_donor.csv downloaded 23 November.
+Join by record_id with a many to one clinical key. The biological unit is donor.
+Primary sample: Alpha cell type, glucose 5 mM, age at least 18 years, reported
+diagnosis other than Type1, finite total_exocytosis_fF_pF_donor, HbA1c, age and
+BMI, and reported Male or Female sex. Prior feasibility audit expects 77 donors
+(65 reported no diabetes and 12 Type2); the analysis must reproduce this count.
+Do not adjust for diagnosis_computed because its definition incorporates HbA1c.
+Do not infer missing metadata or recover cross publication identities from
+similar phenotype values. Normalize RRIDs only by stripping literal RRID:.
+
+Primary model and inference
+OLS of native total alpha exocytosis in fF/pF on HbA1c, age, male indicator and
+BMI, including an intercept. HbA1c is continuous and scaled so one unit is
+10 mmol/mol: HbA1c percent times 10.929/10 (constant centering is immaterial).
+Use HC3 covariance, two sided normal reference, 95 percent confidence interval.
+Report beta in fF/pF per 10 mmol/mol and beta divided by primary outcome SD.
+Report complete donor flow, covariate ranges and full sample data in clean CSV.
+No significant threshold can replace effect and interval interpretation.
+
+Prespecified primary sensitivity analyses
+Use Huber robust regression with the same design matrix; leave one donor out
+OLS HC3 coefficient range and influence diagnostics; donor bootstrap 5000 draws
+with fixed seed 20261124 and percentile 95 percent interval, refitting all terms.
+Inspect outcome distribution without deleting extremes. If all primary outcomes
+are nonnegative, repeat the adjusted model with log1p outcome; report native
+and transformed estimands separately. No outlier removal based on the outcome.
+These are sensitivity analyses of one primary exposure, not new discoveries.
+
+Fixed secondary testing family
+Four secondary tests are prespecified and BH adjusted together: (1) adjusted
+native Alpha total exocytosis association at 1 mM glucose; (2) the corresponding
+association at 10 mM; (3) common HbA1c slope across all eligible Alpha conditions
+with glucose indicator effects and donor clustered CR1 covariance, t reference
+using number of donors minus one; (4) HbA1c by Alpha versus Beta cell type
+interaction in common complete donors at 5 mM. For test 4 use stacked native
+exocytosis with separate cell intercept and HbA1c slopes, age, sex and BMI by
+cell interactions, donor clustered CR1 covariance and donor based t reference.
+Report matched cell type slopes descriptively as well. These outcomes have the
+same physical units but do not establish endocrine specificity of AA sensing.
+Do not call different condition rows independent replication cohorts.
+No other electrical current, transcript, nutrient or subgroup hypothesis test
+will be promoted in this analysis. If a defined model cannot be fit, record why
+and retain that position in the four test family conservatively as p one.
+
+Verification and reporting
+Independently reconstruct primary OLS and HC3 covariance in NumPy directly from
+the raw CSV join and compare coefficient, SE and cohort IDs with statsmodels.
+Check unique donor keys at the primary glucose level, finite values, RRID
+overlap against current project donors, and source hashes before and after.
+Retain original reported diagnosis separately from computed diagnosis. Document
+potential reuse across IsletCore publications. Report every prespecified model
+regardless of significance and state that no equivalent independent AA challenge
+is available. Use a descriptive HbA1c scatter and coefficient interval plot.

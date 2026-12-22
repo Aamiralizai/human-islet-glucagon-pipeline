@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-16",
+  "revision": "r5",
+  "primary_clinical_models_refitted": false,
+  "old_molecular_inputs_corrected": "SSTR3 newly recovered rows; existing 108 model definitions unchanged.",
+  "new_association_models_fitted_for_document_preparation": false,
+  "sources": [
+    {
+      "analysis": "programme",
+      "project_relative_folder": "Public_data_extension_2026-12-15",
+      "report": "Public_data_extension_report_2026-12-15.txt",
+      "entry_point": "run_extension.py",
+      "scope": "Frozen-cache verification by default; --recompute-statistics replays fixed Python statistics, not the complete upstream R/raw-NGS workflow.",
+      "files": [
+        {
+          "path": "Public_data_extension_2026-12-15/Public_data_extension_report_2026-12-15.txt",
+          "sha256": "7717233bf28038e58f7ba2547f7daa952d77ef640c4787bd6cd2bbebdd9a40c2"
+        },
+        {
+          "path": "Public_data_extension_2026-12-15/run_extension.py",
+          "sha256": "88f2b667bd601fd8d4bbacdeb384e0f474ed5d325f77c5d261a5f922c05816d6"
+        },
+        {
+          "path": "Public_data_extension_2026-12-15/Extension_manifest.json",
+          "sha256": "87c29c2472be477dc630477ccb1b0de96a0c4eb097ce14da012c00e73a130b67"
+        },
+        {
+          "path": "Public_data_extension_2026-12-15/Extension_status.json",
+          "sha256": "26777ad191f0e9a6e4127f1a44a4d01123d74e02ed93fe8c6d14bac6b43531f0"
+        }
+      ]
+    },
+    {
+      "analysis": "physiology",
+      "project_relative_folder": "Public_physiology_analyses_2026-12-15",
+      "report": "Public_physiology_report_2026-12-15.txt",
+      "entry_point": "run_pipeline.py",
+      "scope": "Default verification; --recompute is explicit. Uses frozen processed source caches.",
+      "files": [
+        {
+          "path": "Public_physiology_analyses_2026-12-15/Public_physiology_report_2026-12-15.txt",
+          "sha256": "4859ddcffd6dec1fa08561bdd854d29620603470e7843199fdb704fe86778b8f"
+        },
+        {
+          "path": "Public_physiology_analyses_2026-12-15/run_pipeline.py",
+          "sha256": "e7090dfd2c1b7c6d1c5cb11b05f8aa820ecf96fa4370b2c5b38df943f1d4bf55"
+        },
+        {
+          "path": "Public_physiology_analyses_2026-12-15/OUTPUT_MANIFEST.json",
+          "sha256": "dc102d5c793f1fe4bea0aa454d556c45e8a5fd1b47bef9e07097c0c881992c2c"
+        },
+        {
+          "path": "Public_physiology_analyses_2026-12-15/Analysis_status.json",
+          "sha256": "5fb5c4f86da8c96f3a1f04896a052213c4a5d9d8752e5a519e499d1176cdcf5b"
+        }
+      ]
+    },
+    {
+      "analysis": "splice and legacy gene correction",
+      "project_relative_folder": "SLC7A2_calibration_2026-12-16",
+      "report": "CALIBRATION_REPORT.md",
+      "entry_point": "code/run_pipeline.py",
+      "scope": "--mode verify checks release; --mode replay recounts retained regional evidence; --mode legacy-replay reconstructs corrected existing gene models. The previous splicing pilot remains a sibling dependency.",
+      "files": [
+        {
+          "path": "SLC7A2_calibration_2026-12-16/CALIBRATION_REPORT.md",
+          "sha256": "e99e714967d9fe6dd92852345db39b4c3c806184714944a04f5cdee9fa59bed2"
+        },
+        {
+          "path": "SLC7A2_calibration_2026-12-16/code/run_pipeline.py",
+          "sha256": "a48150e44bfbb0a7279e036c798fedbf52ed25972fc79cd9d807f2687bd51a3b"
+        },
+        {
+          "path": "SLC7A2_calibration_2026-12-16/OUTPUT_MANIFEST.json",
+          "sha256": "9755ba1639fd7eb4f9bcfd99aedcc83f9a1cd6baf22a35011e1486fb6db31729"
+        }
+      ]
+    },
+    {
+      "analysis": "methylation initial feasibility",
+      "project_relative_folder": "Methylation_purity_coverage_pilot_2026-12-16",
+      "report": "PILOT_REPORT.md",
+      "entry_point": "code/run_pilot.py",
+      "scope": "Technical extraction/coverage evidence; no functional association was fitted in this initial phase.",
+      "files": [
+        {
+          "path": "Methylation_purity_coverage_pilot_2026-12-16/PILOT_REPORT.md",
+          "sha256": "980b74b9f983dbbaf1d881657a02b87015c75f25f14d678ae15096b9cb0ce393"
+        },
+        {
+          "path": "Methylation_purity_coverage_pilot_2026-12-16/code/run_pilot.py",
+          "sha256": "0f3d4f086e82a71bfd3217eb473edaba7e972a2619a23a23a539b1af2d75e524"
+        },
+        {
+          "path": "Methylation_purity_coverage_pilot_2026-12-16/OUTPUT_MANIFEST.json",
+          "sha256": "d9e4d8c80774c66e8f976c92283f7db61bd50a26d684860ff2db7282b3c3f12f"
+        }
+      ]
+    },
+    {
+      "analysis": "methylation purity and AA",
+      "project_relative_folder": "Methylation_purity_resolution_AA_2026-12-16",
+      "report": "PILOT_REPORT.md",
+      "entry_point": "code/run_pipeline.py",
+      "scope": "Frozen-cache science replay and model QA, including failed bootstrap statuses. Consult the source README/runner help for options; this is not a universal raw-read workflow.",
+      "files": [
+        {
+          "path": "Methylation_purity_resolution_AA_2026-12-16/PILOT_REPORT.md",
+          "sha256": "000db6a431dbefdee8608a9538469c3d1e804572f43c6d19824d4f816f44fd0c"
+        },
+        {
+          "path": "Methylation_purity_resolution_AA_2026-12-16/code/run_pipeline.py",
+          "sha256": "e9186b8f5cd04a6e8205fbe9e10d13fc3238ea1e92e92c82e5ec56055e63db63"
+        },
+        {
+          "path": "Methylation_purity_resolution_AA_2026-12-16/OUTPUT_MANIFEST.json",
+          "sha256": "a91d7d295bbc5383a2de8f5e66cfe5b558ccbaa753c972eb4fdad4523ba6d75c"
+        },
+        {
+          "path": "Methylation_purity_resolution_AA_2026-12-16/PHASE_RESULT.json",
+          "sha256": "d4d343663ea825bb208ec534f1a57218c9a4b301e0e87a18bb6bc88ced797bbb"
+        }
+      ]
+    },
+    {
+      "analysis": "validation access audit",
+      "project_relative_folder": "Cysteine_public_data_audit_2026-12-16",
+      "report": "AUDIT_REPORT.md",
+      "entry_point": "code/audit_sources.py",
+      "scope": "Saved bounded public retrieval audit; no usable donor-resolved source file or biological model verified.",
+      "files": [
+        {
+          "path": "Cysteine_public_data_audit_2026-12-16/AUDIT_REPORT.md",
+          "sha256": "9d0e8ee83349c437b09687dd8098d8ab02cc427adc563299cb7a9edd6616f7ef"
+        },
+        {
+          "path": "Cysteine_public_data_audit_2026-12-16/code/audit_sources.py",
+          "sha256": "9a99d5186baa4c567bcf831184321ad91277a06bb02cce5c76ea4237bb56d6dd"
+        },
+        {
+          "path": "Cysteine_public_data_audit_2026-12-16/OUTPUT_MANIFEST.json",
+          "sha256": "36f64ca71ab7cbc70c6fdc61ea29d6ad7ab37adb6f590d65e5cbd9a5e34f9287"
+        }
+      ]
+    }
+  ]
+}
